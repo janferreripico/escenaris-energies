@@ -139,7 +139,7 @@ function metroEdge(from,grp,sh){sh=sh||[0,0];const c=[d3.mean(grp,x=>CEN[x][0])+
 function metroOutline(grp,v){const g=gCasc.append('g').style('pointer-events','none'),m=g.append('mask').attr('id','met-mask').attr('maskUnits','userSpaceOnUse').attr('x',-50).attr('y',-50).attr('width',1200).attr('height',1100);
   m.append('rect').attr('x',-50).attr('y',-50).attr('width',1200).attr('height',1100).attr('fill','#fff');grp.forEach(c=>m.append('path').attr('d',OG.paths[c]).attr('fill','#000'));
   const o=g.append('g').attr('mask','url(#met-mask)');grp.forEach(c=>o.append('path').attr('d',OG.paths[c]).attr('fill','none').attr('stroke','var(--futurs-ink)').attr('stroke-width',5).attr('stroke-linejoin','round'));
-  if(v==null)return;const [x,y]=CEN['Barcelonès'];[['Àrea metropolitana',0],[`en rep ${nf0.format(v/1000)} TWh`,17]].forEach(([t,dy])=>gCasc.append('text').attr('class','tk').attr('x',x+26).attr('y',y+48+dy).attr('fill','var(--futurs-ink)').text(t));}
+  if(v==null)return;const [x,y]=CEN['Barcelonès'];[['Àrea metropolitana',0],[`en rep ${nf0.format(v/1000)} TWh`,PH?50:17]].forEach(([t,dy])=>gCasc.append('text').attr('class','tk').attr('x',x+26).attr('y',y+48+dy).attr('fill','var(--futurs-ink)').text(t));}
 var NETPOS=null,TREEKEY=null,EXTB=new Set();
 // "Tres llocs": what leaves the refinery and the two nuclear plants, in the same line style as every other flow
 function drawPlants(){const egen=d3.sum(COMS,c=>C[c].elec+C[c].loss),met=['Barcelonès',...METRO],W=v=>Math.max(1.4,v/1000*.8);W.min=.03;
@@ -152,7 +152,7 @@ function drawPlants(){const egen=d3.sum(COMS,c=>C[c].elec+C[c].loss),met=['Barce
   {const g=R['Catalunya central'],b=CEN['Bages'];g.x=b[0]*g.v;g.y=b[1]*g.v;}
   W.min=0;src.forEach(([a,f,col],i)=>{const it=Object.entries(R).filter(([k])=>k!=='Camp i Ebre').map(([k,g])=>{const o=[[7,5],[-9,-7],[-1,-1]][i],m=k==='Àrea metropolitana';return {to:k,v:d3.sum(g.m.filter(c=>c!==a),f),at:m?metroEdge(CEN[a],met,[[0,30],[0,-60],[0,-15]][i]):[g.x/g.v+o[0],g.y/g.v+o[1]]};});
     drawSpine(gCasc.append('g'),a,it,col,W);});
-  Object.entries(R).forEach(([k,g])=>{const m=k==='Àrea metropolitana',b=CEN['Barcelonès'],q=k==='Camp i Ebre'?[118,850]:m?[b[0]+26,b[1]+48]:[g.x/g.v,g.y/g.v-30];[k,nf0.format(g.v/1000)+' TWh'].forEach((t,n)=>gCasc.append('text').attr('class','tk').attr('x',q[0]).attr('y',q[1]+n*17).attr('text-anchor',m?'start':'middle').attr('fill','var(--futurs-ink)').text(t));});
+  Object.entries(R).forEach(([k,g])=>{const m=k==='Àrea metropolitana',b=CEN['Barcelonès'],q=k==='Camp i Ebre'?[118,850]:m?[b[0]+26,b[1]+48]:[g.x/g.v,g.y/g.v-30];(PH&&!m?[nf0.format(g.v/1000)+' TWh']:[k,nf0.format(g.v/1000)+' TWh']).forEach((t,n)=>gCasc.append('text').attr('class','tk').attr('x',q[0]).attr('y',q[1]+n*(PH?50:17)).attr('text-anchor',m?'start':'middle').attr('fill','var(--futurs-ink)').text(t));});
   metroOutline(met,null);gLbl.selectAll('text').remove();
   gLbl.raise();gCasc.selectAll('text.tk').raise();}
 function drawCasc(){if(!gCasc)return;gCasc.selectAll('*').remove();NETPOS=null;TREEKEY=null;EXTB.clear();
@@ -180,7 +180,7 @@ function drawCasc(){if(!gCasc)return;gCasc.selectAll('*').remove();NETPOS=null;T
     const it=mine.filter(f=>!grp.includes(f[1])).map(([,b,v])=>({to:b,v}));if(mv)it.push({to:'Àrea metropolitana',v:mv,at:metroEdge(CEN[c],grp)});
     drawSpine(gCasc.append('g'),c,it,FLOWCOL[i],W);});
   // supplier names at the root of each tree
-  TREEKEY.forEach(t=>{const [x,y]=CEN[t.c];gCasc.append('text').attr('x',x).attr('y',y-14).attr('text-anchor','middle').attr('class','tk').attr('fill',t.col).text(`${t.c} · ${nf1.format(t.v/1000)} TWh`);});
+  TREEKEY.forEach(t=>{const [x,y]=CEN[t.c];gCasc.append('text').attr('x',x).attr('y',y-14).attr('text-anchor','middle').attr('class','tk').attr('fill',t.col).text(PH?`${t.c} ${nf0.format(t.v/1000)}`:`${t.c} · ${nf1.format(t.v/1000)} TWh`);});
   gLbl.selectAll('text').filter(function(){return main.concat(met.length>1?METRO:[]).some(c=>this.textContent&&this.textContent.toUpperCase().startsWith(c.toUpperCase()));}).remove();gLbl.raise();gCasc.selectAll('text.tk').raise();}
 
 /* ---------- Sankey ---------- */
@@ -530,7 +530,7 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-allcat]'))openC
  stLegend=(f=>function(){const el=document.getElementById('st-leg');if(S.fl==='casc'&&!S.sel){f();return;}
   if(S.only){el.innerHTML='';return;}
   if(S.plants){el.innerHTML=line(10,.8,'#4a3f33','10 TWh de carburants')+line(10,.8,'var(--elec)','10 TWh d\'electricitat nuclear');return;}
-  setSteps();const flow=S.sc!=='B'&&(S.fl==='all'||S.sel);el.innerHTML=(S.sel&&!ST.x?'':scale())+(flow?line(S.sel?1:5,2.2,S.sel?'var(--elec)':'var(--futurs-ink)',S.sel?'1 TWh':'5 TWh')+(S.sel?line(FW(10)/2.2,2.2,'var(--elec)','0,01'):''):'');})(stLegend);
+  setSteps();const flow=S.sc!=='B'&&(S.fl==='all'||S.sel);el.innerHTML=(S.sel&&!ST.x?'':scale())+(flow?line(S.sel?1:5,2.2,S.sel?'var(--elec)':'var(--futurs-ink)',S.sel?'1 TWh':'5 TWh')+(S.sel&&!PH?line(FW(10)/2.2,2.2,'var(--elec)','0,01'):''):'');})(stLegend);
  // story maps: only the boxes the text talks about
  render=(f=>function(){f.apply(this,arguments);const id=document.body.classList.contains('storymode')&&!ST.x?SCR[ST.i].id:null,hide=id==='transforma'?['fora','gas']:id==='fora'?['fora']:[];if(!hide.length)return;
   gBox.selectAll('g.bx').filter(b=>b&&hide.includes(b.k)).style('display','none');[gGate,gGateL].forEach(g=>g.selectAll('path,text,g').filter(d=>d&&(hide.includes(d.a)||hide.includes(d.b))).style('display','none'));})(render);
@@ -720,9 +720,9 @@ const METRO5={uni:[137280,187604],doc:[5627+4914+2284+1452+518+420+80,19404-408]
  VIEWS.turisme={l:'Turisme',draw:h=>{h.innerHTML=`<div class="vz-h"><span class="vz-k">Barcelona · creixement del 2015 al 2025</span><h3>Molts més viatgers que veïns nous</h3></div><div class="vz-b vz-hb"><div class="hb hb-c hb-t">${P.map(([l,n,v,k])=>bar(l,n,v/P[0][2]*100,k?'var(--futurs-ink)':'var(--sur3)','+'+f(v)+'%')+'</span></div>').join('')}</div></div><p class="vz-n">Els passatgers d'avió inclouen els residents que viatgen i les connexions.</p>`;}};
  SCR.splice(SCR.indexOf(S_('pendent')),0,{id:'pobles',act:'',t:'També passa dins de cada comarca',cap:'',map:sst({}),view:'pobles',views:['pobles'],
   body:()=>`<p>No és només una qüestió de Barcelona. A tot el país, els pobles generarien energia per a la seva ciutat de referència.</p>
-   <p>El mapa no ho deixa veure, perquè suma cada comarca sencera. Però si hi mirem a dins, fora de l'àrea metropolitana, la ciutat més gran de cada comarca:</p>
-   ${big([['37%','de l\'electricitat de les llars la gasta la ciutat'],['9%','de l\'energia del vent i del sol s\'hi generaria el 2050']])}`,
-  more:`<p>Són la suma de 38 comarques. Només en dues la ciutat generaria una part igual o més gran que la que gasta: el Garraf (Vilanova i la Geltrú) i l'Alta Ribagorça (el Pont de Suert).</p><p>Fem servir l'electricitat de les llars perquè s'acosta al nombre d'habitants. No és tot el consum: hi falten la indústria, els serveis, el gas i els carburants. La generació és la que preveu el PLATER a cada municipi, teulades incloses, sense la hidràulica ni l'eòlica marina.</p>`,
+   <p>El mapa no ho deixa veure, perquè suma cada comarca sencera. Però si hi mirem a dins, la ciutat més gran de cada comarca concentra bona part del consum de les llars i molt poca de la generació.</p>
+   ${big([['37%','de l\'electricitat de les llars la gasta la ciutat més gran de cada comarca'],['9%','de l\'energia del vent i del sol s\'hi generaria el 2050']])}`,
+  more:`<p>Les dues xifres són la suma de 38 comarques, sense les cinc de l'àrea metropolitana. Només en dues la ciutat generaria una part igual o més gran que la que gasta: el Garraf (Vilanova i la Geltrú) i l'Alta Ribagorça (el Pont de Suert).</p><p>Fem servir l'electricitat de les llars perquè s'acosta al nombre d'habitants. No és tot el consum: hi falten la indústria, els serveis, el gas i els carburants. La generació és la que preveu el PLATER a cada municipi, teulades incloses, sense la hidràulica ni l'eòlica marina.</p>`,
   src:'ICAEN, consum elèctric per municipis 2023; PLATER, potència per municipi; PROENCAT 2050. Elaboració pròpia.'},
  {id:'ciutat',act:'',t:'Els pobles també depenen de les ciutats',cap:'',map:sst({}),view:'ciutat',views:['ciutat'],
   body:()=>`<p>L'electricitat aniria sobretot dels pobles a les ciutats. En sentit contrari hi van serveis i coneixement. Les ciutats mitjanes en donen molts: 30 de les 43 comarques tenen llits per a malalts aguts. Però els més especialitzats es concentren a la metròpoli.</p>
@@ -765,7 +765,7 @@ const METRO5={uni:[137280,187604],doc:[5627+4914+2284+1452+518+420+80,19404-408]
   src:'ICAEN, potència instal·lada a final del 2025 i PROENCAT 2050; OBERCat, informe 2025.'},
  {id:'just',act:'',t:'Qui acull els parcs n\'ha de sortir guanyant',cap:'',map:sst({}),view:'just',views:['just'],
   body:()=>`<p>Cal fer-ho de pressa, i cal que sigui just. Els parcs canvien el paisatge d'uns quants pobles, però l'energia serveix a tothom.</p>
-   <p>Ja hi ha exemples: tres parcs pagaran 250.000 € l'any a Vilalba dels Arcs, un poble de 600 habitants. Si tots els parcs ho fessin així el 2050:</p>
+   <p>Ja hi ha exemples: tres parcs pagaran 250.000 € l'any a Vilalba dels Arcs, un poble de 600 habitants. Si tots els parcs ho fessin així el 2050, els pobles que els acullen rebrien molt i a cada llar li costaria poc.</p>
    ${big([[f(Math.round(ch('Terra Alta')))+' €','per habitant i any per als municipis de la Terra Alta'],[nf1.format(cK)+' cèntims','per cada kWh, si ho paguéssim entre tots']])}
    <p><button class="btn" data-go="explora"><svg class="ico"><use href="#i-mapa"/></svg>Busca la teva comarca al mapa</button></p>`,
   more:()=>`<p>Per a una llar que gasta 3.000 kWh l'any serien uns ${f(cK*30)} €. En total, uns ${f(Math.round(cT/1e7)*10)} milions d'euros l'any.</p><p>El 5% surt dels acords de la Terra Alta: un 4% dels ingressos per als municipis amb molins i un 1% per als veïns. El càlcul inclou el vent i el sol a terra, no les teulades ni l'eòlica marina. El 2025 el preu mitjà del mercat va ser de 65 €; amb més sol i vent, el que cobren els parcs acostuma a ser més baix.</p><p>Hi ha altres maneres de fer-ho. Galícia cobra un cànon als molins (22 milions el 2024) i n'ha de destinar almenys la meitat als municipis afectats. A Dinamarca, els veïns més propers cobren cada any una part de la producció.</p><p>Els diners no ho arreglen tot: també compta on es posen els parcs i com es decideix.</p>`,

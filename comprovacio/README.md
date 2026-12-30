@@ -1,4 +1,4 @@
-# Comprovació de xifres · mapa v7.16, model v4.7 (30/12/2026)
+# Comprovació de xifres · mapa v7.18, model v4.7 (30/12/2026)
 
 Les xifres de la pàgina s'han recalculat fora del seu codi (`01_xifres.py`, `02_fronteres.py`, `03_aviacio.py` i `04_pobles.py`; les de la refineria i les superfícies, a mà), a partir de `dades/balanc_comarcal_2023.xlsx` (model v4.7) i del balanç energètic de l'ICAEN 2023. Les externes s'han contrastat amb la font. Això comprova que la pàgina diu el que diuen les dades; no valida els supòsits del model.
 

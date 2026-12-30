@@ -458,9 +458,9 @@ body.storymode .backstory{display:none}
  .st-map .maplab{left:0;right:0;top:0;max-width:none;height:36px;display:flex;align-items:center;gap:6px;text-align:left;overflow:hidden;white-space:nowrap}.maplab .y{display:none}.maplab .t,body.storymode .maplab .t.cap{font-size:14px!important;line-height:1.1;max-width:none!important;margin:0!important;overflow:hidden;text-overflow:ellipsis}.maplab .f{font-size:9px;padding:1px 4px;margin:0!important;flex:none}
  .st-map #map{top:38px;height:calc(100% - 38px)}
  .xpanel .legend{overflow-x:auto}.xpanel .legend .ramp{min-width:330px}.xpanel .seg{width:auto;max-width:100%}.xpanel .ctl{grid-template-columns:1fr}
- #map .lbl{font-size:30px;stroke-width:9px}#map .lbl.rest{display:none}#map .lbl.self{font-size:34px}
+ #map .lbl{font-size:37px;stroke-width:11px;letter-spacing:-.04em}#map .lbl.rest{display:none}#map .lbl.self{font-size:42px}
  #map .bx text:not(.big):not(.val),#map .node text:not(.big):not(.val){display:none}
- #map .bx .big{font-size:36px}#map .bx .val{display:none}#map .node .big{font-size:36px}
+ #map .bx .big,#map .node .big{font-size:54px}#map .bx text.val,#map .node text.val{font-family:var(--futurs-font-mono);font-size:48px;letter-spacing:-.03em}#map .gnum{font-size:44px}
  .wl-cs{grid-template-columns:1fr;gap:14px}.wl-steps{grid-template-columns:1fr 1fr}.wl-steps div:nth-child(3){padding-left:0;border-left:0}
  .wl-lead{font-size:16.5px!important}
  .ch2 .p2{grid-template-columns:110px 1fr}
@@ -761,7 +761,9 @@ let HIDDEN=0;
 const defs=svg.append('defs');[['ar-in','var(--futurs-ink)'],['ar-out','var(--out)'],['ar-elec','var(--elec)'],['ar-all','var(--futurs-ink)'],['ar-gate','var(--futurs-ink-dark)']].forEach(([id,c])=>defs.append('marker').attr('id',id).attr('viewBox','0 0 10 10').attr('refX',6).attr('refY',5).attr('markerWidth',id==='ar-all'?3:2.6).attr('markerHeight',id==='ar-all'?3:2.6).attr('orient','auto-start-reverse').append('path').attr('d','M0,0 L10,5 L0,10 z').attr('fill',c));
 const gFill=svg.append('g'),gOut=svg.append('g'),gGate=svg.append('g'),gGateL=svg.append('g'),gOff=svg.append('g'),gCase=svg.append('g'),gFlow=svg.append('g'),gDot=svg.append('g'),gBub=svg.append('g'),gNode=svg.append('g'),gLbl=svg.append('g');
 const CEN={...OG.c};
-const BOS={x:850,y:588,w:200,h:124}; CEN[P]=[BOS.x+BOS.w/2,BOS.y+BOS.h/2];
+// phones: the map is drawn at about a fifth of its size, so everything written on it has its own, larger layout. The boxes use the free space beside the map
+const PH=matchMedia('(max-width:900px)').matches,BIG=PH?54:null;
+const BOS=PH?{x:905,y:655,w:345,h:134}:{x:850,y:588,w:200,h:124}; CEN[P]=[BOS.x+BOS.w/2,BOS.y+BOS.h/2];
 const paths={};
 COMS.forEach(c=>{paths[c]=gFill.append('path').attr('class','com').attr('d',OG.paths[c]).attr('tabindex',0).attr('role','button').attr('aria-label',c)
   .on('mouseenter',()=>{HOV=c;drawOutlines();}).on('mousemove',e=>showTip(e,c)).on('mouseleave',()=>{hideTip();HOV=null;drawOutlines();}).on('click',()=>select(c))
@@ -770,18 +772,18 @@ COMS.forEach(c=>{paths[c]=gFill.append('path').attr('class','com').attr('d',OG.p
 const nb=gNode.append('g').attr('class','node').attr('tabindex',0).attr('role','button').attr('aria-label','Consums sense territori')
  .on('click',()=>select(P)).on('mousemove',e=>showTip(e,P)).on('mouseleave',hideTip).on('keydown',e=>{if(e.key==='Enter')select(P);});
 nb.append('rect').attr('x',BOS.x).attr('y',BOS.y).attr('width',BOS.w).attr('height',BOS.h);
-nb.append('text').attr('x',BOS.x+14).attr('y',BOS.y+32).attr('class','big').text('sense territori');
+nb.append('text').attr('x',BOS.x+14).attr('y',BOS.y+(PH?56:32)).attr('class','big').text('sense territori');
 nb.append('text').attr('x',BOS.x+14).attr('y',BOS.y+58).text('aviació · navegació');
 nb.append('text').attr('x',BOS.x+14).attr('y',BOS.y+76).text('camions de pas');
-const nbv=nb.append('text').attr('x',BOS.x+14).attr('y',BOS.y+104).attr('class','val num');
+const nbv=nb.append('text').attr('x',BOS.x+14).attr('y',BOS.y+(PH?112:104)).attr('class','val num');
 // offshore wind: a node at sea, like the other units outside the map
-const OFF={x:935,y:455,w:120,h:96}; const OFFP=[OFF.x+OFF.w/2,OFF.y];
+const OFF=PH?{x:985,y:440,w:310,h:134}:{x:935,y:455,w:120,h:96}; const OFFP=[OFF.x+OFF.w/2,OFF.y];
 const offLink=gOff.append('path').attr('class','link');
 const og=gOff.append('g').attr('class','node');
 const offRect=og.append('rect').attr('x',OFF.x).attr('y',OFF.y).attr('width',OFF.w).attr('height',OFF.h);
-og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+28).attr('class','big').text('eòlica');
-og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+50).attr('class','big').text('marina');
-og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+74).attr('class','val num').text('13,2 TWh');
+og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+(PH?56:28)).attr('class','big').text(PH?'eòlica marina':'eòlica');
+og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+50).attr('class','big').text(PH?'':'marina');
+og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+(PH?112:74)).attr('class','val num').text('13,2 TWh');
 const offT=og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+h0(OFF)+0);
 function h0(o){return o.h+18;}
 function arcD(a,b,k){const dx=b[0]-a[0],dy=b[1]-a[1];k=k??0.16;const mx=(a[0]+b[0])/2-dy*k,my=(a[1]+b[1])/2+dx*k;return `M${a[0]},${a[1]} Q${mx},${my} ${b[0]},${b[1]}`;}
@@ -836,8 +838,8 @@ function route(L,hub){
 // labels placed greedily: try above, below, right, left; drop a label that would overlap another or a box
 function placeLabels(lab){const placed=[],avoid=Object.values(BX).concat([BOS,OFF]).map(b=>[b.x,b.y,b.x+b.w,b.y+b.h]);
   const hit=r=>placed.concat(avoid).some(q=>!(r[2]<q[0]||r[0]>q[2]||r[3]<q[1]||r[1]>q[3]));
-  return lab.filter(d=>{const t=d.t||d.c,w=t.length*(d.cls==='self'?10.4:9.4)+8,h=19,[x,y]=CEN[d.c];
-    for(const [dx,dy] of [[0,-16],[0,26],[w/2+14,6],[-w/2-14,6],[0,-34],[0,44]]){const r=[x+dx-w/2,y+dy-h+3,x+dx+w/2,y+dy+3];
+  return lab.filter(d=>{const t=d.t||d.c,w=t.length*(PH?(d.cls==='self'?23.6:20.8):d.cls==='self'?10.4:9.4)+8,h=PH?42:19,[x,y]=CEN[d.c];
+    for(const [dx,dy] of PH?[[0,-24],[0,52],[w/2+22,12],[-w/2-22,12],[0,-70],[0,96],[-w/2-22,-34],[-w/2-22,58]]:[[0,-16],[0,26],[w/2+14,6],[-w/2-14,6],[0,-34],[0,44]]){const r=[x+dx-w/2,y+dy-h+3,x+dx+w/2,y+dy+3];
       if(!hit(r)){placed.push(r);d.x=x+dx;d.y=y+dy;return true;}}
     return d.cls==='self'?(d.x=x,d.y=y-16,true):false;});}
 
@@ -858,7 +860,7 @@ function drawMap(){
   const none=!ub.dissolved&&ub.cons<1; if(none) nb.select('rect').attr('fill','var(--futurs-paper)');
   const dark=!ub.dissolved&&!none&&binOf(metricVal(ub))<2;
   nb.selectAll('text').style('fill',dark?'var(--futurs-paper)':'var(--futurs-ink)');
-  nbv.text(ub.dissolved?'repartits per població':none?'sense electricitat':ub.gen<1?gwh(ub.cons)+' de consum':fmtMetric(metricVal(ub)));
+  nbv.text(ub.dissolved?(PH?'repartits':'repartits per població'):none?(PH?'0 TWh':'sense electricitat'):ub.gen<1?gwh(ub.cons)+(PH?'':' de consum'):fmtMetric(metricVal(ub)));
   og.classed('on',S.sel==='Alt Empordà'&&S.mar==='com');setSteps();offRect.attr('fill',`var(${STEPS[5]})`);
   // offshore
   const show50=S.sc==='C1'||S.sc==='C2'; gOff.style('display',show50?null:'none');
@@ -909,7 +911,7 @@ function drawMap(){
    .attr('marker-end',d=>d.t==='levy'||d.t==='exp'?null:`url(#${!d.col?'ar-all':d.col==='var(--elec)'?'ar-elec':d.col==='var(--out)'?'ar-out':'ar-in'})`).style('stroke-opacity',d=>d.plant?.55:d.col&&!focus?.85:null).attr('marker-end',function(d){return d.plant&&d.w<3?null:this.getAttribute('marker-end');});
   // labels
   let lab=[];
-  if(focus){if(S.sel!==P) lab.push({c:S.sel,cls:'self'});const seen=new Set([S.sel]);lab=lab.concat(L.filter(l=>COMS.includes(l.o)&&!seen.has(l.o)&&seen.add(l.o)).slice(0,7).map(l=>({c:l.o,cls:'',t:l.o+' · '+gwh(l.v)})));}
+  if(focus){if(S.sel!==P) lab.push({c:S.sel,cls:'self'});const seen=new Set([S.sel]);lab=lab.concat(L.filter(l=>COMS.includes(l.o)&&!seen.has(l.o)&&seen.add(l.o)).slice(0,PH?4:7).map(l=>({c:l.o,cls:'',t:l.o+' · '+gwh(l.v)})));}
   else if(S.only){lab=S.only.map(c=>({c,cls:''}));}
   else{lab=(S.hl?[{c:S.hl,cls:'self'}]:[]).concat(COMS.filter(c=>c!==S.hl).sort((a,b)=>Math.abs(U[b].bal)-Math.abs(U[a].bal)).slice(0,6).map(c=>({c,cls:'rest'})));}
   lab=placeLabels(lab);
@@ -921,7 +923,7 @@ function drawMap(){
 
 /* ---------- what crosses the border: one box per source, only the ones that matter in each view ---------- */
 // boxes in one row along the bottom (inputs and outputs) and the grid at the top right: aligned, same height, no overlaps
-const BX={xarxa:{x:440,y:6,w:232,h:104,a:'b'},urani:{x:230,y:884,w:170,h:104,a:'t'},petroli:{x:408,y:884,w:235,h:104,a:'t'},
+const BX=PH?{xarxa:{x:530,y:-14,w:330,h:134,a:'b'},urani:{x:245,y:864,w:232,h:134,a:'t'},petroli:{x:487,y:864,w:262,h:134,a:'t'},fora:{x:759,y:864,w:345,h:134,a:'t'},gas:{x:1127,y:864,w:232,h:134,a:'t'}}:{xarxa:{x:440,y:6,w:232,h:104,a:'b'},urani:{x:230,y:884,w:170,h:104,a:'t'},petroli:{x:408,y:884,w:235,h:104,a:'t'},
   fora:{x:651,y:884,w:205,h:104,a:'t'},gas:{x:864,y:884,w:186,h:104,a:'t'}};
 for(const k in BX){const b=BX[k];CEN[k]=b.a==='l'?[b.x,b.y+b.h/2]:b.a==='b'?[b.x+b.w/2,b.y+b.h]:[b.x+b.w/2,b.y];}
 const XK='xarxa';
@@ -995,17 +997,17 @@ function drawBorder(){
   gGate.selectAll('path.case').data(L.length>8?[]:L,l=>l.a+'>'+l.b).join('path').attr('class','case').attr('fill','none').attr('stroke','var(--futurs-paper)').attr('stroke-width',l=>w(l.v)+4).attr('d',pd);
   gGate.selectAll('path.gate').data(L,l=>l.a+'>'+l.b).join('path').attr('class',l=>'gate'+(l.dash?' dash':'')).attr('fill','none')
     .attr('stroke','var(--futurs-ink-dark)').attr('stroke-width',l=>w(l.v)).attr('d',pd).attr('marker-end',l=>l.sq?null:'url(#ar-gate)');
-  gGate.selectAll('rect').data(sq,l=>l.sq).join('rect').attr('x',l=>CEN[l.b][0]-12).attr('y',l=>CEN[l.b][1]-12).attr('width',24).attr('height',24)
+  gGate.selectAll('rect').data(sq,l=>l.sq).join('rect').attr('x',l=>CEN[l.b][0]-(PH?29:12)).attr('y',l=>CEN[l.b][1]-(PH?29:12)).attr('width',PH?58:24).attr('height',PH?58:24)
     .attr('fill','var(--futurs-ink-dark)').attr('stroke','var(--futurs-paper)').attr('stroke-width',2.5);
-  gGateL.selectAll('text').data(sq,l=>l.sq).join('text').attr('class','gnum').attr('x',l=>CEN[l.b][0]).attr('y',l=>CEN[l.b][1]+5).attr('text-anchor','middle').text((l,i)=>i+1);
+  gGateL.selectAll('text').data(sq,l=>l.sq).join('text').attr('class','gnum').attr('x',l=>CEN[l.b][0]).attr('y',l=>CEN[l.b][1]+(PH?16:5)).attr('text-anchor','middle').text((l,i)=>i+1);
   const on=new Set(S.sel?L.flatMap(l=>[l.a,l.b]):[]); if(S.sel) links().forEach(l=>{if(l.a===S.sel)on.add(l.b);if(l.b===S.sel)on.add(l.a);});
   const g=gBox.selectAll('g.bx').data(B,b=>b.k).join(en=>{const g=en.append('g').attr('class','node bx');g.append('rect');g.append('text').attr('class','big');g.append('text').attr('class','l1');g.append('text').attr('class','l2');g.append('text').attr('class','val num');return g;});
   g.on('mouseenter',(e,b)=>{if(S.sel)return;S.boxPrev=S.box;S.box=b.k;S.boxH=true;drawMap();}).on('mouseleave',()=>{if(!S.boxH)return;S.box=S.boxPrev||null;S.boxH=false;drawMap();}).on('click',(e,b)=>{if(S.sel)return;S.box=S.box===b.k?null:b.k;drawMap();});
   g.classed('on',b=>on.has(b.k)).classed('in',b=>b.kind==='in').classed('out',b=>b.kind==='out');
-  g.select('rect').attr('x',b=>BX[b.k].x).attr('y',b=>BX[b.k].y).attr('width',b=>BX[b.k].w).attr('height',b=>BX[b.k].h)
+  g.select('rect').attr('x',b=>BX[b.k].x).attr('y',b=>BX[b.k].y).attr('width',b=>PH?Math.max(BX[b.k].w,b.t.length*22+28):BX[b.k].w).attr('height',b=>BX[b.k].h)
    .attr('fill',b=>b.kind==='in'&&!b.dash?'var(--futurs-ink-dark)':'var(--futurs-paper)').style('stroke',b=>b.k===XK&&b.kind==='out'?'var(--elec)':b.kind==='out'?'var(--futurs-ink)':null).style('stroke-dasharray',b=>b.dash||b.k==='fora'?'5 4':null);
-  g.select('.big').attr('x',b=>BX[b.k].x+12).attr('y',b=>BX[b.k].y+33).text(b=>b.t);
-  g.select('.val').attr('x',b=>BX[b.k].x+12).attr('y',b=>BX[b.k].y+65).attr('text-anchor','start').text(b=>b.v);
+  g.select('.big').attr('x',b=>BX[b.k].x+12).attr('y',b=>BX[b.k].y+(PH?56:33)).text(b=>b.t);
+  g.select('.val').attr('x',b=>BX[b.k].x+12).attr('y',b=>BX[b.k].y+(PH?112:65)).attr('text-anchor','start').text(b=>b.v);
   g.select('.l1').attr('x',b=>BX[b.k].x+12).attr('y',b=>BX[b.k].y+92).text(b=>b.l[0]||'');
   g.select('.l2').text('');
   g.each(function(b){d3.select(this).selectAll('text').style('fill',b.kind==='in'&&!b.dash?'var(--futurs-paper)':b.k===XK&&b.kind==='out'?'var(--el-t)':'var(--futurs-ink)');});
@@ -1454,8 +1456,13 @@ document.addEventListener('keydown',e=>{if(!document.body.classList.contains('st
   if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();stGo(ST.i+1);} else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();stGo(ST.i-1);}
   else if(e.key==='Escape') document.getElementById('st-index').classList.remove('on');});
 // stories-like on touch: swipe left/right on the panel
-(()=>{let x0=null;const el=document.getElementById('story');el.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;},{passive:true});
-  el.addEventListener('touchend',e=>{if(x0==null||ST.x)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>60) stGo(ST.i+(dx<0?1:-1));x0=null;},{passive:true});})();
+// swipe sideways = next or previous screen, only inside a chapter (the four story chapters count as one). Never on the home page, on something that
+// scrolls or reacts sideways by itself, with two fingers, or when the finger is really scrolling up or down
+(()=>{let a=null;const el=document.getElementById('story'),own=n=>{for(;n&&n!==el;n=n.parentElement){if(n.matches('.pcc,select,input,.cat-sc'))return true;if(n.scrollWidth>n.clientWidth+4&&/auto|scroll/.test(getComputedStyle(n).overflowX)&&!n.matches('.st-panel'))return true;}return false;};
+  el.addEventListener('touchstart',e=>{const t=e.touches[0];a=e.touches.length>1||ST.x||SCR[ST.i].cover||own(e.target)?null:[t.clientX,t.clientY];},{passive:true});
+  el.addEventListener('touchcancel',()=>{a=null;},{passive:true});
+  el.addEventListener('touchend',e=>{if(!a||ST.x)return;const t=e.changedTouches[0],dx=t.clientX-a[0],dy=t.clientY-a[1];a=null;if(Math.abs(dx)<70||Math.abs(dx)<2*Math.abs(dy))return;
+    const j=ST.i+(dx<0?1:-1),c=chapOf(ST.i),d=SCR[j]&&chapOf(j);if(c&&d&&(c===d||(!c.extra&&!d.extra)))stGo(j);},{passive:true});})();
 // the old in-explorer tour now opens the story
 document.getElementById('t-relat').onclick=()=>stEnter(Math.max(1,ST.i));
 

@@ -205,6 +205,7 @@ rep("</head>", "<style>body.oncover #st-open-index{display:none}.story.nomap .st
     "@media(max-width:900px){.st-panel.cover .cv{display:flex;flex-direction:column}.st-panel.cover .cv-art{height:22vh!important;top:auto}.hm-go .btn{max-width:100%;white-space:normal;text-align:left}.st-panel.cover .pst{width:46vw}}</style></head>")
 # gràfics de barres: la columna dels noms fa l'amplada del nom més llarg, i les barres comencen just després
 rep("</head>", "<style>@supports(grid-template-columns:subgrid){.hb{grid-template-columns:fit-content(210px) minmax(0,1fr);column-gap:18px}.hb>*{grid-column:1/-1}.hb-r{grid-template-columns:subgrid}@media(max-width:900px){.hb{grid-template-columns:fit-content(118px) minmax(0,1fr);column-gap:10px}}}</style></head>")
+rep("</head>", "<style>@media(max-width:900px){.lg-l{white-space:nowrap;flex:none}#map text.tk{font-size:42px;stroke-width:12px;letter-spacing:-.03em}}</style></head>")
 # Versió en proves: avís a dalt de totes les pantalles. Quan es validi, posa-ho a False
 PROVA = True
 if PROVA:

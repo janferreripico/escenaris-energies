@@ -459,9 +459,9 @@ body.storymode .backstory{display:none}
  .st-map .maplab{left:0;right:0;top:0;max-width:none;height:36px;display:flex;align-items:center;gap:6px;text-align:left;overflow:hidden;white-space:nowrap}.maplab .y{display:none}.maplab .t,body.storymode .maplab .t.cap{font-size:14px!important;line-height:1.1;max-width:none!important;margin:0!important;overflow:hidden;text-overflow:ellipsis}.maplab .f{font-size:9px;padding:1px 4px;margin:0!important;flex:none}
  .st-map #map{top:38px;height:calc(100% - 38px)}
  .xpanel .legend{overflow-x:auto}.xpanel .legend .ramp{min-width:330px}.xpanel .seg{width:auto;max-width:100%}.xpanel .ctl{grid-template-columns:1fr}
- #map .lbl{font-size:30px;stroke-width:9px}#map .lbl.rest{display:none}#map .lbl.self{font-size:34px}
+ #map .lbl{font-size:37px;stroke-width:11px;letter-spacing:-.04em}#map .lbl.rest{display:none}#map .lbl.self{font-size:42px}
  #map .bx text:not(.big):not(.val),#map .node text:not(.big):not(.val){display:none}
- #map .bx .big{font-size:36px}#map .bx .val{display:none}#map .node .big{font-size:36px}
+ #map .bx .big,#map .node .big{font-size:54px}#map .bx text.val,#map .node text.val{font-family:var(--futurs-font-mono);font-size:48px;letter-spacing:-.03em}#map .gnum{font-size:44px}
  .wl-cs{grid-template-columns:1fr;gap:14px}.wl-steps{grid-template-columns:1fr 1fr}.wl-steps div:nth-child(3){padding-left:0;border-left:0}
  .wl-lead{font-size:16.5px!important}
  .ch2 .p2{grid-template-columns:110px 1fr}
@@ -597,7 +597,7 @@ body.storymode:not(.oncover) #st-explore{display:none}
 svg.sk text{font-family:var(--futurs-font-sans);font-size:13px;fill:var(--futurs-ink);paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
 @media(max-width:900px){.cv-ch-g{grid-template-columns:1fr}.st-chn{max-width:42vw;overflow:hidden;text-overflow:ellipsis}}
 </style>
-<style>.rnlogo{display:block;flex:none;color:var(--futurs-paper)}.rnlogo svg{display:block;height:24px;width:auto}.st-bar .rnlogo svg{height:21px}.st-bar{grid-template-columns:auto auto minmax(0,1fr) auto}.cv-logos{display:none}footer .rnlogo{align-self:start;margin-top:14px}@media(max-width:900px){.st-bar{grid-template-columns:minmax(0,1fr) auto}.st-bar .rnlogo{display:none}.st-panel.cover .cv-logos{display:flex;align-items:center;gap:20px;margin:0 0 14px}.cv-logos .brandlogo{display:flex!important;--bl:34px}.cv-logos .rnlogo svg{height:21px}}</style><style>body.oncover #st-open-index{display:none}.story.nomap .st-panel.cover{display:block;padding-bottom:40px;overflow-x:hidden}.st-panel.cover .cv{display:block;min-height:0}.st-panel.cover .cv-txt{max-width:560px}.st-panel.cover .cv-art{top:18px;bottom:auto;height:min(56vh,560px)}.hm-go{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.hm-rows{position:relative;z-index:2;margin-top:clamp(28px,5vh,52px)}.st-panel.cover .cat-row{max-width:none;margin:26px 0 0}.st-panel.cover .hm-rows h3{color:var(--futurs-paper)}.story.nomap .st-panel.cover>h2{font-size:clamp(46px,5.2vw,84px)}@media(max-width:900px){.st-panel.cover .cv{display:flex;flex-direction:column}.st-panel.cover .cv-art{height:22vh!important;top:auto}.hm-go .btn{max-width:100%;white-space:normal;text-align:left}.st-panel.cover .pst{width:46vw}}</style><style>@supports(grid-template-columns:subgrid){.hb{grid-template-columns:fit-content(210px) minmax(0,1fr);column-gap:18px}.hb>*{grid-column:1/-1}.hb-r{grid-template-columns:subgrid}@media(max-width:900px){.hb{grid-template-columns:fit-content(118px) minmax(0,1fr);column-gap:10px}}}</style><meta name="robots" content="noindex"><style>:root{--pv:28px}body{padding-top:var(--pv)}@media(min-width:901px){.st-panel:not(.cover):not(.xpanel){padding-top:18px;padding-bottom:12px}}.prova{position:fixed;top:0;left:0;right:0;height:var(--pv);z-index:200;background:#E8B94A;color:#16140f;display:flex;align-items:center;justify-content:center;gap:10px;font:500 13.5px var(--futurs-font-sans);white-space:nowrap;overflow:hidden}.prova b{font-weight:700;text-transform:uppercase;letter-spacing:.04em}body.storymode .story,.story,.cat,.cd,.dlg,.st-index,.aud{top:var(--pv)!important}@media(max-width:560px){.prova .pl{display:none}}</style></head>
+<style>.rnlogo{display:block;flex:none;color:var(--futurs-paper)}.rnlogo svg{display:block;height:24px;width:auto}.st-bar .rnlogo svg{height:21px}.st-bar{grid-template-columns:auto auto minmax(0,1fr) auto}.cv-logos{display:none}footer .rnlogo{align-self:start;margin-top:14px}@media(max-width:900px){.st-bar{grid-template-columns:minmax(0,1fr) auto}.st-bar .rnlogo{display:none}.st-panel.cover .cv-logos{display:flex;align-items:center;gap:20px;margin:0 0 14px}.cv-logos .brandlogo{display:flex!important;--bl:34px}.cv-logos .rnlogo svg{height:21px}}</style><style>body.oncover #st-open-index{display:none}.story.nomap .st-panel.cover{display:block;padding-bottom:40px;overflow-x:hidden}.st-panel.cover .cv{display:block;min-height:0}.st-panel.cover .cv-txt{max-width:560px}.st-panel.cover .cv-art{top:18px;bottom:auto;height:min(56vh,560px)}.hm-go{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.hm-rows{position:relative;z-index:2;margin-top:clamp(28px,5vh,52px)}.st-panel.cover .cat-row{max-width:none;margin:26px 0 0}.st-panel.cover .hm-rows h3{color:var(--futurs-paper)}.story.nomap .st-panel.cover>h2{font-size:clamp(46px,5.2vw,84px)}@media(max-width:900px){.st-panel.cover .cv{display:flex;flex-direction:column}.st-panel.cover .cv-art{height:22vh!important;top:auto}.hm-go .btn{max-width:100%;white-space:normal;text-align:left}.st-panel.cover .pst{width:46vw}}</style><style>@supports(grid-template-columns:subgrid){.hb{grid-template-columns:fit-content(210px) minmax(0,1fr);column-gap:18px}.hb>*{grid-column:1/-1}.hb-r{grid-template-columns:subgrid}@media(max-width:900px){.hb{grid-template-columns:fit-content(118px) minmax(0,1fr);column-gap:10px}}}</style><style>@media(max-width:900px){.lg-l{white-space:nowrap;flex:none}#map text.tk{font-size:42px;stroke-width:12px;letter-spacing:-.03em}}</style><meta name="robots" content="noindex"><style>:root{--pv:28px}body{padding-top:var(--pv)}@media(min-width:901px){.st-panel:not(.cover):not(.xpanel){padding-top:18px;padding-bottom:12px}}.prova{position:fixed;top:0;left:0;right:0;height:var(--pv);z-index:200;background:#E8B94A;color:#16140f;display:flex;align-items:center;justify-content:center;gap:10px;font:500 13.5px var(--futurs-font-sans);white-space:nowrap;overflow:hidden}.prova b{font-weight:700;text-transform:uppercase;letter-spacing:.04em}body.storymode .story,.story,.cat,.cd,.dlg,.st-index,.aud{top:var(--pv)!important}@media(max-width:560px){.prova .pl{display:none}}</style></head>
 <body><div class="prova" role="note"><b>En proves</b><span>Versió per validar<span class="pl">: les xifres i els textos encara poden canviar</span></span></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <symbol id="i-endavant" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="butt" stroke-linejoin="round"><line x1="4" y1="12" x2="18.5" y2="12"/><polyline points="13.5,7 18.5,12 13.5,17"/></g></symbol>
@@ -894,7 +894,9 @@ let HIDDEN=0;
 const defs=svg.append('defs');[['ar-in','var(--futurs-ink)'],['ar-out','var(--out)'],['ar-elec','var(--elec)'],['ar-all','var(--futurs-ink)'],['ar-gate','var(--futurs-ink-dark)']].forEach(([id,c])=>defs.append('marker').attr('id',id).attr('viewBox','0 0 10 10').attr('refX',6).attr('refY',5).attr('markerWidth',id==='ar-all'?3:2.6).attr('markerHeight',id==='ar-all'?3:2.6).attr('orient','auto-start-reverse').append('path').attr('d','M0,0 L10,5 L0,10 z').attr('fill',c));
 const gFill=svg.append('g'),gOut=svg.append('g'),gGate=svg.append('g'),gGateL=svg.append('g'),gOff=svg.append('g'),gCase=svg.append('g'),gFlow=svg.append('g'),gDot=svg.append('g'),gBub=svg.append('g'),gNode=svg.append('g'),gLbl=svg.append('g');
 const CEN={"Alt Camp": [363.3, 653.3], "Alt Empordà": [883.3, 239.0], "Alt Penedès": [486.2, 628.2], "Alt Urgell": [387.2, 252.5], "Alta Ribagorça": [210.2, 160.8], "Anoia": [450.2, 539.4], "Aran": [211.5, 58.3], "Bages": [520.6, 459.8], "Baix Camp": [261.0, 733.1], "Baix Ebre": [127.1, 857.9], "Baix Empordà": [918.7, 387.1], "Baix Llobregat": [570.0, 624.0], "Baix Penedès": [429.0, 678.6], "Barcelonès": [634.1, 619.4], "Berguedà": [534.6, 315.9], "Cerdanya": [515.9, 201.6], "Conca de Barberà": [331.4, 604.8], "Garraf": [511.9, 681.1], "Garrigues": [209.1, 606.9], "Garrotxa": [754.0, 291.0], "Gironès": [844.9, 383.3], "Lluçanès": [606.3, 362.0], "Maresme": [751.0, 535.3], "Moianès": [608.4, 454.7], "Montsià": [106.3, 930.5], "Noguera": [239.6, 412.3], "Osona": [674.6, 384.5], "Pallars Jussà": [242.2, 274.2], "Pallars Sobirà": [319.1, 137.0], "Pla d'Urgell": [225.7, 518.5], "Pla de l'Estany": [830.6, 315.5], "Priorat": [206.0, 698.8], "Ribera d'Ebre": [144.6, 735.5], "Ripollès": [653.8, 248.0], "Segarra": [359.1, 491.6], "Segrià": [117.8, 554.3], "Selva": [787.7, 435.4], "Solsonès": [425.7, 372.1], "Tarragonès": [355.7, 722.4], "Terra Alta": [67.5, 768.1], "Urgell": [293.3, 519.1], "Vallès Occidental": [598.5, 553.4], "Vallès Oriental": [689.8, 510.3]};
-const BOS={x:850,y:588,w:200,h:124}; CEN[P]=[BOS.x+BOS.w/2,BOS.y+BOS.h/2];
+// phones: the map is drawn at about a fifth of its size, so everything written on it has its own, larger layout. The boxes use the free space beside the map
+const PH=matchMedia('(max-width:900px)').matches,BIG=PH?54:null;
+const BOS=PH?{x:905,y:655,w:345,h:134}:{x:850,y:588,w:200,h:124}; CEN[P]=[BOS.x+BOS.w/2,BOS.y+BOS.h/2];
 const paths={};
 COMS.forEach(c=>{paths[c]=gFill.append('path').attr('class','com').attr('d',OG.paths[c]).attr('tabindex',0).attr('role','button').attr('aria-label',c)
   .on('mouseenter',()=>{HOV=c;drawOutlines();}).on('mousemove',e=>showTip(e,c)).on('mouseleave',()=>{hideTip();HOV=null;drawOutlines();}).on('click',()=>select(c))
@@ -903,18 +905,18 @@ COMS.forEach(c=>{paths[c]=gFill.append('path').attr('class','com').attr('d',OG.p
 const nb=gNode.append('g').attr('class','node').attr('tabindex',0).attr('role','button').attr('aria-label','Consums sense territori')
  .on('click',()=>select(P)).on('mousemove',e=>showTip(e,P)).on('mouseleave',hideTip).on('keydown',e=>{if(e.key==='Enter')select(P);});
 nb.append('rect').attr('x',BOS.x).attr('y',BOS.y).attr('width',BOS.w).attr('height',BOS.h);
-nb.append('text').attr('x',BOS.x+14).attr('y',BOS.y+32).attr('class','big').text('sense territori');
+nb.append('text').attr('x',BOS.x+14).attr('y',BOS.y+(PH?56:32)).attr('class','big').text('sense territori');
 nb.append('text').attr('x',BOS.x+14).attr('y',BOS.y+58).text('aviació · navegació');
 nb.append('text').attr('x',BOS.x+14).attr('y',BOS.y+76).text('camions de pas');
-const nbv=nb.append('text').attr('x',BOS.x+14).attr('y',BOS.y+104).attr('class','val num');
+const nbv=nb.append('text').attr('x',BOS.x+14).attr('y',BOS.y+(PH?112:104)).attr('class','val num');
 // offshore wind: a node at sea, like the other units outside the map
-const OFF={x:935,y:455,w:120,h:96}; const OFFP=[OFF.x+OFF.w/2,OFF.y];
+const OFF=PH?{x:985,y:440,w:310,h:134}:{x:935,y:455,w:120,h:96}; const OFFP=[OFF.x+OFF.w/2,OFF.y];
 const offLink=gOff.append('path').attr('class','link');
 const og=gOff.append('g').attr('class','node');
 const offRect=og.append('rect').attr('x',OFF.x).attr('y',OFF.y).attr('width',OFF.w).attr('height',OFF.h);
-og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+28).attr('class','big').text('eòlica');
-og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+50).attr('class','big').text('marina');
-og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+74).attr('class','val num').text('13,2 TWh');
+og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+(PH?56:28)).attr('class','big').text(PH?'eòlica marina':'eòlica');
+og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+50).attr('class','big').text(PH?'':'marina');
+og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+(PH?112:74)).attr('class','val num').text('13,2 TWh');
 const offT=og.append('text').attr('x',OFF.x+12).attr('y',OFF.y+h0(OFF)+0);
 function h0(o){return o.h+18;}
 function arcD(a,b,k){const dx=b[0]-a[0],dy=b[1]-a[1];k=k??0.16;const mx=(a[0]+b[0])/2-dy*k,my=(a[1]+b[1])/2+dx*k;return `M${a[0]},${a[1]} Q${mx},${my} ${b[0]},${b[1]}`;}
@@ -969,8 +971,8 @@ function route(L,hub){
 // labels placed greedily: try above, below, right, left; drop a label that would overlap another or a box
 function placeLabels(lab){const placed=[],avoid=Object.values(BX).concat([BOS,OFF]).map(b=>[b.x,b.y,b.x+b.w,b.y+b.h]);
   const hit=r=>placed.concat(avoid).some(q=>!(r[2]<q[0]||r[0]>q[2]||r[3]<q[1]||r[1]>q[3]));
-  return lab.filter(d=>{const t=d.t||d.c,w=t.length*(d.cls==='self'?10.4:9.4)+8,h=19,[x,y]=CEN[d.c];
-    for(const [dx,dy] of [[0,-16],[0,26],[w/2+14,6],[-w/2-14,6],[0,-34],[0,44]]){const r=[x+dx-w/2,y+dy-h+3,x+dx+w/2,y+dy+3];
+  return lab.filter(d=>{const t=d.t||d.c,w=t.length*(PH?(d.cls==='self'?23.6:20.8):d.cls==='self'?10.4:9.4)+8,h=PH?42:19,[x,y]=CEN[d.c];
+    for(const [dx,dy] of PH?[[0,-24],[0,52],[w/2+22,12],[-w/2-22,12],[0,-70],[0,96],[-w/2-22,-34],[-w/2-22,58]]:[[0,-16],[0,26],[w/2+14,6],[-w/2-14,6],[0,-34],[0,44]]){const r=[x+dx-w/2,y+dy-h+3,x+dx+w/2,y+dy+3];
       if(!hit(r)){placed.push(r);d.x=x+dx;d.y=y+dy;return true;}}
     return d.cls==='self'?(d.x=x,d.y=y-16,true):false;});}
 
@@ -991,7 +993,7 @@ function drawMap(){
   const none=!ub.dissolved&&ub.cons<1; if(none) nb.select('rect').attr('fill','var(--futurs-paper)');
   const dark=!ub.dissolved&&!none&&metricVal(ub)!=null&&binOf(metricVal(ub))<2;
   nb.selectAll('text').style('fill',dark?'var(--futurs-paper)':'var(--futurs-ink)');
-  nbv.text(ub.dissolved?'repartits per població':none?'sense electricitat':ub.gen<1?gwh(ub.cons)+' de consum':fmtMetric(metricVal(ub)));
+  nbv.text(ub.dissolved?(PH?'repartits':'repartits per població'):none?(PH?'0 TWh':'sense electricitat'):ub.gen<1?gwh(ub.cons)+(PH?'':' de consum'):fmtMetric(metricVal(ub)));
   og.classed('on',S.sel==='Alt Empordà'&&S.mar==='com');setSteps();offRect.attr('fill',`var(${STEPS[5]})`);
   // offshore
   const show50=S.sc==='C1'||S.sc==='C2'; gOff.style('display',show50?null:'none');
@@ -1042,7 +1044,7 @@ function drawMap(){
    .attr('marker-end',d=>d.t==='levy'||d.t==='exp'?null:`url(#${!d.col?'ar-all':d.col==='var(--elec)'?'ar-elec':d.col==='var(--out)'?'ar-out':'ar-in'})`).style('stroke-opacity',d=>d.plant?.55:d.col&&!focus?.85:null).attr('marker-end',function(d){return d.plant&&d.w<3?null:this.getAttribute('marker-end');});
   // labels
   let lab=[];
-  if(focus){if(S.sel!==P) lab.push({c:S.sel,cls:'self'});const seen=new Set([S.sel]);lab=lab.concat(L.filter(l=>COMS.includes(l.o)&&!seen.has(l.o)&&seen.add(l.o)).slice(0,7).map(l=>({c:l.o,cls:'',t:l.o+' · '+gwh(l.v)})));}
+  if(focus){if(S.sel!==P) lab.push({c:S.sel,cls:'self'});const seen=new Set([S.sel]);lab=lab.concat(L.filter(l=>COMS.includes(l.o)&&!seen.has(l.o)&&seen.add(l.o)).slice(0,PH?4:7).map(l=>({c:l.o,cls:'',t:l.o+' · '+gwh(l.v)})));}
   else if(S.only){lab=S.only.map(c=>({c,cls:''}));}
   else{lab=(S.hl?[{c:S.hl,cls:'self'}]:[]).concat(COMS.filter(c=>c!==S.hl).sort((a,b)=>Math.abs(U[b].bal)-Math.abs(U[a].bal)).slice(0,6).map(c=>({c,cls:'rest'})));}
   lab=placeLabels(lab);
@@ -1055,7 +1057,7 @@ function drawMap(){
 
 /* ---------- what crosses the border: one box per source, only the ones that matter in each view ---------- */
 // boxes in one row along the bottom (inputs and outputs) and the grid at the top right: aligned, same height, no overlaps
-const BX={xarxa:{x:440,y:6,w:232,h:104,a:'b'},urani:{x:230,y:884,w:170,h:104,a:'t'},petroli:{x:408,y:884,w:235,h:104,a:'t'},
+const BX=PH?{xarxa:{x:530,y:-14,w:330,h:134,a:'b'},urani:{x:245,y:864,w:232,h:134,a:'t'},petroli:{x:487,y:864,w:262,h:134,a:'t'},fora:{x:759,y:864,w:345,h:134,a:'t'},gas:{x:1127,y:864,w:232,h:134,a:'t'}}:{xarxa:{x:440,y:6,w:232,h:104,a:'b'},urani:{x:230,y:884,w:170,h:104,a:'t'},petroli:{x:408,y:884,w:235,h:104,a:'t'},
   fora:{x:651,y:884,w:205,h:104,a:'t'},gas:{x:864,y:884,w:186,h:104,a:'t'}};
 for(const k in BX){const b=BX[k];CEN[k]=b.a==='l'?[b.x,b.y+b.h/2]:b.a==='b'?[b.x+b.w/2,b.y+b.h]:[b.x+b.w/2,b.y];}
 const XK='xarxa';
@@ -1129,17 +1131,17 @@ function drawBorder(){
   gGate.selectAll('path.case').data(L.length>8?[]:L,l=>l.a+'>'+l.b).join('path').attr('class','case').attr('fill','none').attr('stroke','var(--futurs-paper)').attr('stroke-width',l=>w(l.v)+4).attr('d',pd);
   gGate.selectAll('path.gate').data(L,l=>l.a+'>'+l.b).join('path').attr('class',l=>'gate'+(l.dash?' dash':'')).attr('fill','none')
     .attr('stroke','var(--futurs-ink-dark)').attr('stroke-width',l=>w(l.v)).attr('d',pd).attr('marker-end',l=>l.sq?null:'url(#ar-gate)');
-  gGate.selectAll('rect').data(sq,l=>l.sq).join('rect').attr('x',l=>CEN[l.b][0]-12).attr('y',l=>CEN[l.b][1]-12).attr('width',24).attr('height',24)
+  gGate.selectAll('rect').data(sq,l=>l.sq).join('rect').attr('x',l=>CEN[l.b][0]-(PH?29:12)).attr('y',l=>CEN[l.b][1]-(PH?29:12)).attr('width',PH?58:24).attr('height',PH?58:24)
     .attr('fill','var(--futurs-ink-dark)').attr('stroke','var(--futurs-paper)').attr('stroke-width',2.5);
-  gGateL.selectAll('text').data(sq,l=>l.sq).join('text').attr('class','gnum').attr('x',l=>CEN[l.b][0]).attr('y',l=>CEN[l.b][1]+5).attr('text-anchor','middle').text((l,i)=>i+1);
+  gGateL.selectAll('text').data(sq,l=>l.sq).join('text').attr('class','gnum').attr('x',l=>CEN[l.b][0]).attr('y',l=>CEN[l.b][1]+(PH?16:5)).attr('text-anchor','middle').text((l,i)=>i+1);
   const on=new Set(S.sel?L.flatMap(l=>[l.a,l.b]):[]); if(S.sel) links().forEach(l=>{if(l.a===S.sel)on.add(l.b);if(l.b===S.sel)on.add(l.a);});
   const g=gBox.selectAll('g.bx').data(B,b=>b.k).join(en=>{const g=en.append('g').attr('class','node bx');g.append('rect');g.append('text').attr('class','big');g.append('text').attr('class','l1');g.append('text').attr('class','l2');g.append('text').attr('class','val num');return g;});
   g.on('mouseenter',(e,b)=>{if(S.sel)return;S.boxPrev=S.box;S.box=b.k;S.boxH=true;drawMap();}).on('mouseleave',()=>{if(!S.boxH)return;S.box=S.boxPrev||null;S.boxH=false;drawMap();}).on('click',(e,b)=>{if(S.sel)return;S.box=S.box===b.k?null:b.k;drawMap();});
   g.classed('on',b=>on.has(b.k)).classed('in',b=>b.kind==='in').classed('out',b=>b.kind==='out');
-  g.select('rect').attr('x',b=>BX[b.k].x).attr('y',b=>BX[b.k].y).attr('width',b=>BX[b.k].w).attr('height',b=>BX[b.k].h)
+  g.select('rect').attr('x',b=>BX[b.k].x).attr('y',b=>BX[b.k].y).attr('width',b=>PH?Math.max(BX[b.k].w,b.t.length*22+28):BX[b.k].w).attr('height',b=>BX[b.k].h)
    .attr('fill',b=>b.kind==='in'&&!b.dash?'var(--futurs-ink-dark)':'var(--futurs-paper)').style('stroke',b=>b.k===XK&&b.kind==='out'?'var(--elec)':b.kind==='out'?'var(--futurs-ink)':null).style('stroke-dasharray',b=>b.dash||b.k==='fora'?'5 4':null);
-  g.select('.big').attr('x',b=>BX[b.k].x+12).attr('y',b=>BX[b.k].y+33).text(b=>b.t);
-  g.select('.val').attr('x',b=>BX[b.k].x+12).attr('y',b=>BX[b.k].y+65).attr('text-anchor','start').text(b=>b.v);
+  g.select('.big').attr('x',b=>BX[b.k].x+12).attr('y',b=>BX[b.k].y+(PH?56:33)).text(b=>b.t);
+  g.select('.val').attr('x',b=>BX[b.k].x+12).attr('y',b=>BX[b.k].y+(PH?112:65)).attr('text-anchor','start').text(b=>b.v);
   g.select('.l1').attr('x',b=>BX[b.k].x+12).attr('y',b=>BX[b.k].y+92).text(b=>b.l[0]||'');
   g.select('.l2').text('');
   g.each(function(b){d3.select(this).selectAll('text').style('fill',b.kind==='in'&&!b.dash?'var(--futurs-paper)':b.k===XK&&b.kind==='out'?'var(--el-t)':'var(--futurs-ink)');});
@@ -1589,8 +1591,13 @@ document.addEventListener('keydown',e=>{if(!document.body.classList.contains('st
   if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();stGo(ST.i+1);} else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();stGo(ST.i-1);}
   else if(e.key==='Escape') document.getElementById('st-index').classList.remove('on');});
 // stories-like on touch: swipe left/right on the panel
-(()=>{let x0=null;const el=document.getElementById('story');el.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;},{passive:true});
-  el.addEventListener('touchend',e=>{if(x0==null||ST.x)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>60) stGo(ST.i+(dx<0?1:-1));x0=null;},{passive:true});})();
+// swipe sideways = next or previous screen, only inside a chapter (the four story chapters count as one). Never on the home page, on something that
+// scrolls or reacts sideways by itself, with two fingers, or when the finger is really scrolling up or down
+(()=>{let a=null;const el=document.getElementById('story'),own=n=>{for(;n&&n!==el;n=n.parentElement){if(n.matches('.pcc,select,input,.cat-sc'))return true;if(n.scrollWidth>n.clientWidth+4&&/auto|scroll/.test(getComputedStyle(n).overflowX)&&!n.matches('.st-panel'))return true;}return false;};
+  el.addEventListener('touchstart',e=>{const t=e.touches[0];a=e.touches.length>1||ST.x||SCR[ST.i].cover||own(e.target)?null:[t.clientX,t.clientY];},{passive:true});
+  el.addEventListener('touchcancel',()=>{a=null;},{passive:true});
+  el.addEventListener('touchend',e=>{if(!a||ST.x)return;const t=e.changedTouches[0],dx=t.clientX-a[0],dy=t.clientY-a[1];a=null;if(Math.abs(dx)<70||Math.abs(dx)<2*Math.abs(dy))return;
+    const j=ST.i+(dx<0?1:-1),c=chapOf(ST.i),d=SCR[j]&&chapOf(j);if(c&&d&&(c===d||(!c.extra&&!d.extra)))stGo(j);},{passive:true});})();
 // the old in-explorer tour now opens the story
 document.getElementById('t-relat').onclick=()=>stEnter(Math.max(1,ST.i));
 
@@ -1735,7 +1742,7 @@ function metroEdge(from,grp,sh){sh=sh||[0,0];const c=[d3.mean(grp,x=>CEN[x][0])+
 function metroOutline(grp,v){const g=gCasc.append('g').style('pointer-events','none'),m=g.append('mask').attr('id','met-mask').attr('maskUnits','userSpaceOnUse').attr('x',-50).attr('y',-50).attr('width',1200).attr('height',1100);
   m.append('rect').attr('x',-50).attr('y',-50).attr('width',1200).attr('height',1100).attr('fill','#fff');grp.forEach(c=>m.append('path').attr('d',OG.paths[c]).attr('fill','#000'));
   const o=g.append('g').attr('mask','url(#met-mask)');grp.forEach(c=>o.append('path').attr('d',OG.paths[c]).attr('fill','none').attr('stroke','var(--futurs-ink)').attr('stroke-width',5).attr('stroke-linejoin','round'));
-  if(v==null)return;const [x,y]=CEN['Barcelonès'];[['Àrea metropolitana',0],[`en rep ${nf0.format(v/1000)} TWh`,17]].forEach(([t,dy])=>gCasc.append('text').attr('class','tk').attr('x',x+26).attr('y',y+48+dy).attr('fill','var(--futurs-ink)').text(t));}
+  if(v==null)return;const [x,y]=CEN['Barcelonès'];[['Àrea metropolitana',0],[`en rep ${nf0.format(v/1000)} TWh`,PH?50:17]].forEach(([t,dy])=>gCasc.append('text').attr('class','tk').attr('x',x+26).attr('y',y+48+dy).attr('fill','var(--futurs-ink)').text(t));}
 var NETPOS=null,TREEKEY=null,EXTB=new Set();
 // "Tres llocs": what leaves the refinery and the two nuclear plants, in the same line style as every other flow
 function drawPlants(){const egen=d3.sum(COMS,c=>C[c].elec+C[c].loss),met=['Barcelonès',...METRO],W=v=>Math.max(1.4,v/1000*.8);W.min=.03;
@@ -1748,7 +1755,7 @@ function drawPlants(){const egen=d3.sum(COMS,c=>C[c].elec+C[c].loss),met=['Barce
   {const g=R['Catalunya central'],b=CEN['Bages'];g.x=b[0]*g.v;g.y=b[1]*g.v;}
   W.min=0;src.forEach(([a,f,col],i)=>{const it=Object.entries(R).filter(([k])=>k!=='Camp i Ebre').map(([k,g])=>{const o=[[7,5],[-9,-7],[-1,-1]][i],m=k==='Àrea metropolitana';return {to:k,v:d3.sum(g.m.filter(c=>c!==a),f),at:m?metroEdge(CEN[a],met,[[0,30],[0,-60],[0,-15]][i]):[g.x/g.v+o[0],g.y/g.v+o[1]]};});
     drawSpine(gCasc.append('g'),a,it,col,W);});
-  Object.entries(R).forEach(([k,g])=>{const m=k==='Àrea metropolitana',b=CEN['Barcelonès'],q=k==='Camp i Ebre'?[118,850]:m?[b[0]+26,b[1]+48]:[g.x/g.v,g.y/g.v-30];[k,nf0.format(g.v/1000)+' TWh'].forEach((t,n)=>gCasc.append('text').attr('class','tk').attr('x',q[0]).attr('y',q[1]+n*17).attr('text-anchor',m?'start':'middle').attr('fill','var(--futurs-ink)').text(t));});
+  Object.entries(R).forEach(([k,g])=>{const m=k==='Àrea metropolitana',b=CEN['Barcelonès'],q=k==='Camp i Ebre'?[118,850]:m?[b[0]+26,b[1]+48]:[g.x/g.v,g.y/g.v-30];(PH&&!m?[nf0.format(g.v/1000)+' TWh']:[k,nf0.format(g.v/1000)+' TWh']).forEach((t,n)=>gCasc.append('text').attr('class','tk').attr('x',q[0]).attr('y',q[1]+n*(PH?50:17)).attr('text-anchor',m?'start':'middle').attr('fill','var(--futurs-ink)').text(t));});
   metroOutline(met,null);gLbl.selectAll('text').remove();
   gLbl.raise();gCasc.selectAll('text.tk').raise();}
 function drawCasc(){if(!gCasc)return;gCasc.selectAll('*').remove();NETPOS=null;TREEKEY=null;EXTB.clear();
@@ -1776,7 +1783,7 @@ function drawCasc(){if(!gCasc)return;gCasc.selectAll('*').remove();NETPOS=null;T
     const it=mine.filter(f=>!grp.includes(f[1])).map(([,b,v])=>({to:b,v}));if(mv)it.push({to:'Àrea metropolitana',v:mv,at:metroEdge(CEN[c],grp)});
     drawSpine(gCasc.append('g'),c,it,FLOWCOL[i],W);});
   // supplier names at the root of each tree
-  TREEKEY.forEach(t=>{const [x,y]=CEN[t.c];gCasc.append('text').attr('x',x).attr('y',y-14).attr('text-anchor','middle').attr('class','tk').attr('fill',t.col).text(`${t.c} · ${nf1.format(t.v/1000)} TWh`);});
+  TREEKEY.forEach(t=>{const [x,y]=CEN[t.c];gCasc.append('text').attr('x',x).attr('y',y-14).attr('text-anchor','middle').attr('class','tk').attr('fill',t.col).text(PH?`${t.c} ${nf0.format(t.v/1000)}`:`${t.c} · ${nf1.format(t.v/1000)} TWh`);});
   gLbl.selectAll('text').filter(function(){return main.concat(met.length>1?METRO:[]).some(c=>this.textContent&&this.textContent.toUpperCase().startsWith(c.toUpperCase()));}).remove();gLbl.raise();gCasc.selectAll('text.tk').raise();}
 
 /* ---------- Sankey ---------- */
@@ -2126,7 +2133,7 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-allcat]'))openC
  stLegend=(f=>function(){const el=document.getElementById('st-leg');if(S.fl==='casc'&&!S.sel){f();return;}
   if(S.only){el.innerHTML='';return;}
   if(S.plants){el.innerHTML=line(10,.8,'#4a3f33','10 TWh de carburants')+line(10,.8,'var(--elec)','10 TWh d\'electricitat nuclear');return;}
-  setSteps();const flow=S.sc!=='B'&&(S.fl==='all'||S.sel);el.innerHTML=(S.sel&&!ST.x?'':scale())+(flow?line(S.sel?1:5,2.2,S.sel?'var(--elec)':'var(--futurs-ink)',S.sel?'1 TWh':'5 TWh')+(S.sel?line(FW(10)/2.2,2.2,'var(--elec)','0,01'):''):'');})(stLegend);
+  setSteps();const flow=S.sc!=='B'&&(S.fl==='all'||S.sel);el.innerHTML=(S.sel&&!ST.x?'':scale())+(flow?line(S.sel?1:5,2.2,S.sel?'var(--elec)':'var(--futurs-ink)',S.sel?'1 TWh':'5 TWh')+(S.sel&&!PH?line(FW(10)/2.2,2.2,'var(--elec)','0,01'):''):'');})(stLegend);
  // story maps: only the boxes the text talks about
  render=(f=>function(){f.apply(this,arguments);const id=document.body.classList.contains('storymode')&&!ST.x?SCR[ST.i].id:null,hide=id==='transforma'?['fora','gas']:id==='fora'?['fora']:[];if(!hide.length)return;
   gBox.selectAll('g.bx').filter(b=>b&&hide.includes(b.k)).style('display','none');[gGate,gGateL].forEach(g=>g.selectAll('path,text,g').filter(d=>d&&(hide.includes(d.a)||hide.includes(d.b))).style('display','none'));})(render);
@@ -2316,9 +2323,9 @@ const METRO5={uni:[137280,187604],doc:[5627+4914+2284+1452+518+420+80,19404-408]
  VIEWS.turisme={l:'Turisme',draw:h=>{h.innerHTML=`<div class="vz-h"><span class="vz-k">Barcelona · creixement del 2015 al 2025</span><h3>Molts més viatgers que veïns nous</h3></div><div class="vz-b vz-hb"><div class="hb hb-c hb-t">${P.map(([l,n,v,k])=>bar(l,n,v/P[0][2]*100,k?'var(--futurs-ink)':'var(--sur3)','+'+f(v)+'%')+'</span></div>').join('')}</div></div><p class="vz-n">Els passatgers d'avió inclouen els residents que viatgen i les connexions.</p>`;}};
  SCR.splice(SCR.indexOf(S_('pendent')),0,{id:'pobles',act:'',t:'També passa dins de cada comarca',cap:'',map:sst({}),view:'pobles',views:['pobles'],
   body:()=>`<p>No és només una qüestió de Barcelona. A tot el país, els pobles generarien energia per a la seva ciutat de referència.</p>
-   <p>El mapa no ho deixa veure, perquè suma cada comarca sencera. Però si hi mirem a dins, fora de l'àrea metropolitana, la ciutat més gran de cada comarca:</p>
-   ${big([['37%','de l\'electricitat de les llars la gasta la ciutat'],['9%','de l\'energia del vent i del sol s\'hi generaria el 2050']])}`,
-  more:`<p>Són la suma de 38 comarques. Només en dues la ciutat generaria una part igual o més gran que la que gasta: el Garraf (Vilanova i la Geltrú) i l'Alta Ribagorça (el Pont de Suert).</p><p>Fem servir l'electricitat de les llars perquè s'acosta al nombre d'habitants. No és tot el consum: hi falten la indústria, els serveis, el gas i els carburants. La generació és la que preveu el PLATER a cada municipi, teulades incloses, sense la hidràulica ni l'eòlica marina.</p>`,
+   <p>El mapa no ho deixa veure, perquè suma cada comarca sencera. Però si hi mirem a dins, la ciutat més gran de cada comarca concentra bona part del consum de les llars i molt poca de la generació.</p>
+   ${big([['37%','de l\'electricitat de les llars la gasta la ciutat més gran de cada comarca'],['9%','de l\'energia del vent i del sol s\'hi generaria el 2050']])}`,
+  more:`<p>Les dues xifres són la suma de 38 comarques, sense les cinc de l'àrea metropolitana. Només en dues la ciutat generaria una part igual o més gran que la que gasta: el Garraf (Vilanova i la Geltrú) i l'Alta Ribagorça (el Pont de Suert).</p><p>Fem servir l'electricitat de les llars perquè s'acosta al nombre d'habitants. No és tot el consum: hi falten la indústria, els serveis, el gas i els carburants. La generació és la que preveu el PLATER a cada municipi, teulades incloses, sense la hidràulica ni l'eòlica marina.</p>`,
   src:'ICAEN, consum elèctric per municipis 2023; PLATER, potència per municipi; PROENCAT 2050. Elaboració pròpia.'},
  {id:'ciutat',act:'',t:'Els pobles també depenen de les ciutats',cap:'',map:sst({}),view:'ciutat',views:['ciutat'],
   body:()=>`<p>L'electricitat aniria sobretot dels pobles a les ciutats. En sentit contrari hi van serveis i coneixement. Les ciutats mitjanes en donen molts: 30 de les 43 comarques tenen llits per a malalts aguts. Però els més especialitzats es concentren a la metròpoli.</p>
@@ -2361,7 +2368,7 @@ const METRO5={uni:[137280,187604],doc:[5627+4914+2284+1452+518+420+80,19404-408]
   src:'ICAEN, potència instal·lada a final del 2025 i PROENCAT 2050; OBERCat, informe 2025.'},
  {id:'just',act:'',t:'Qui acull els parcs n\'ha de sortir guanyant',cap:'',map:sst({}),view:'just',views:['just'],
   body:()=>`<p>Cal fer-ho de pressa, i cal que sigui just. Els parcs canvien el paisatge d'uns quants pobles, però l'energia serveix a tothom.</p>
-   <p>Ja hi ha exemples: tres parcs pagaran 250.000 € l'any a Vilalba dels Arcs, un poble de 600 habitants. Si tots els parcs ho fessin així el 2050:</p>
+   <p>Ja hi ha exemples: tres parcs pagaran 250.000 € l'any a Vilalba dels Arcs, un poble de 600 habitants. Si tots els parcs ho fessin així el 2050, els pobles que els acullen rebrien molt i a cada llar li costaria poc.</p>
    ${big([[f(Math.round(ch('Terra Alta')))+' €','per habitant i any per als municipis de la Terra Alta'],[nf1.format(cK)+' cèntims','per cada kWh, si ho paguéssim entre tots']])}
    <p><button class="btn" data-go="explora"><svg class="ico"><use href="#i-mapa"/></svg>Busca la teva comarca al mapa</button></p>`,
   more:()=>`<p>Per a una llar que gasta 3.000 kWh l'any serien uns ${f(cK*30)} €. En total, uns ${f(Math.round(cT/1e7)*10)} milions d'euros l'any.</p><p>El 5% surt dels acords de la Terra Alta: un 4% dels ingressos per als municipis amb molins i un 1% per als veïns. El càlcul inclou el vent i el sol a terra, no les teulades ni l'eòlica marina. El 2025 el preu mitjà del mercat va ser de 65 €; amb més sol i vent, el que cobren els parcs acostuma a ser més baix.</p><p>Hi ha altres maneres de fer-ho. Galícia cobra un cànon als molins (22 milions el 2024) i n'ha de destinar almenys la meitat als municipis afectats. A Dinamarca, els veïns més propers cobren cada any una part de la producció.</p><p>Els diners no ho arreglen tot: també compta on es posen els parcs i com es decideix.</p>`,
