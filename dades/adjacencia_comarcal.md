@@ -1,0 +1,43 @@
+- **Alt Camp** (6): Alt Penedès, Anoia, Baix Camp, Baix Penedès, Conca de Barberà, Tarragonès
+- **Alt Empordà** (4): Baix Empordà, Garrotxa, Gironès, Pla de l'Estany
+- **Alt Penedès** (5): Alt Camp, Anoia, Baix Llobregat, Baix Penedès, Garraf
+- **Alt Urgell** (6): Berguedà, Cerdanya, Noguera, Pallars Jussà, Pallars Sobirà, Solsonès
+- **Alta Ribagorça** (3): Aran, Pallars Jussà, Pallars Sobirà
+- **Anoia** (7): Alt Camp, Alt Penedès, Bages, Baix Llobregat, Conca de Barberà, Segarra, Solsonès
+- **Aran** (2): Alta Ribagorça, Pallars Sobirà
+- **Bages** (7): Anoia, Baix Llobregat, Berguedà, Lluçanès, Moianès, Solsonès, Vallès Occidental
+- **Baix Camp** (6): Alt Camp, Baix Ebre, Conca de Barberà, Priorat, Ribera d'Ebre, Tarragonès
+- **Baix Ebre** (4): Baix Camp, Montsià, Ribera d'Ebre, Terra Alta
+- **Baix Empordà** (3): Alt Empordà, Gironès, Selva
+- **Baix Llobregat** (6): Alt Penedès, Anoia, Bages, Barcelonès, Garraf, Vallès Occidental
+- **Baix Penedès** (4): Alt Camp, Alt Penedès, Garraf, Tarragonès
+- **Barcelonès** (4): Baix Llobregat, Maresme, Vallès Occidental, Vallès Oriental
+- **Berguedà** (6): Alt Urgell, Bages, Cerdanya, Lluçanès, Ripollès, Solsonès
+- **Cerdanya** (3): Alt Urgell, Berguedà, Ripollès
+- **Conca de Barberà** (7): Alt Camp, Anoia, Baix Camp, Garrigues, Priorat, Segarra, Urgell
+- **Garraf** (3): Alt Penedès, Baix Llobregat, Baix Penedès
+- **Garrigues** (6): Conca de Barberà, Pla d'Urgell, Priorat, Ribera d'Ebre, Segrià, Urgell
+- **Garrotxa** (6): Alt Empordà, Gironès, Osona, Pla de l'Estany, Ripollès, Selva
+- **Gironès** (5): Alt Empordà, Baix Empordà, Garrotxa, Pla de l'Estany, Selva
+- **Lluçanès** (5): Bages, Berguedà, Moianès, Osona, Ripollès
+- **Maresme** (3): Barcelonès, Selva, Vallès Oriental
+- **Moianès** (5): Bages, Lluçanès, Osona, Vallès Occidental, Vallès Oriental
+- **Montsià** (1): Baix Ebre
+- **Noguera** (7): Alt Urgell, Pallars Jussà, Pla d'Urgell, Segarra, Segrià, Solsonès, Urgell
+- **Osona** (6): Garrotxa, Lluçanès, Moianès, Ripollès, Selva, Vallès Oriental
+- **Pallars Jussà** (4): Alt Urgell, Alta Ribagorça, Noguera, Pallars Sobirà
+- **Pallars Sobirà** (4): Alt Urgell, Alta Ribagorça, Aran, Pallars Jussà
+- **Pla d'Urgell** (4): Garrigues, Noguera, Segrià, Urgell
+- **Pla de l'Estany** (3): Alt Empordà, Garrotxa, Gironès
+- **Priorat** (4): Baix Camp, Conca de Barberà, Garrigues, Ribera d'Ebre
+- **Ribera d'Ebre** (6): Baix Camp, Baix Ebre, Garrigues, Priorat, Segrià, Terra Alta
+- **Ripollès** (5): Berguedà, Cerdanya, Garrotxa, Lluçanès, Osona
+- **Segarra** (5): Anoia, Conca de Barberà, Noguera, Solsonès, Urgell
+- **Segrià** (4): Garrigues, Noguera, Pla d'Urgell, Ribera d'Ebre
+- **Selva** (6): Baix Empordà, Garrotxa, Gironès, Maresme, Osona, Vallès Oriental
+- **Solsonès** (6): Alt Urgell, Anoia, Bages, Berguedà, Noguera, Segarra
+- **Tarragonès** (3): Alt Camp, Baix Camp, Baix Penedès
+- **Terra Alta** (2): Baix Ebre, Ribera d'Ebre
+- **Urgell** (5): Conca de Barberà, Garrigues, Noguera, Pla d'Urgell, Segarra
+- **Vallès Occidental** (5): Bages, Baix Llobregat, Barcelonès, Moianès, Vallès Oriental
+- **Vallès Oriental** (6): Barcelonès, Maresme, Moianès, Osona, Selva, Vallès Occidental

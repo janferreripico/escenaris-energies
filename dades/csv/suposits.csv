@@ -1,0 +1,30 @@
+﻿Id;Supòsit;Valor;Origen;Impacte / sensibilitat
+S1;"Any base 2023; consum constant";—;Decisió J. Ferrer;Estructural
+S2;Hidràulica normalitzada a la mitjana 2014-2023;4.003 GWh (2023: 2.235);ICAEN, Balanç elèctric 2010-2024;"+1,8 TWh de generació actual; Pirineu i Ebre"
+S3;Gas PCS→PCI;×0,901;Factor estàndard gas natural;Totals calibrats al Balanç: només afecta el repartiment
+S4;Gas de refineria restat al Tarragonès;254 ktep;Balanç 2023 (sector energètic);Tarragonès
+S5;Gas de cogeneració atribuïble a electricitat;E/0,42, terra del 30% del declarat;Derivat del Balanç 2023: gas a generació (19.167 GWh) − cicles al 52%;Mou ~3,2 TWh de gas industrial dels municipis amb cogeneració a les cel·les en secret (Tarragonès sobretot)
+S6;Electricitat de cogeneració dispersa;0,64 kWh elèctric per kWh de calor recuperada;Ajust propi sobre el dataset municipal;"Etiqueta fòssil/renovable; no canvia el total municipal"
+S7;Romanent declarat no eòlic ni hidràulic;62% renovable / 38% no renovable;Tancament amb ICAEN (FV + altres renovables = 1.717 GWh);"Etiqueta; no canvia el total municipal"
+S8;Municipis en secret petits (no eòlics ni hidràulics);potència × 0,15;Supòsit (FV);533 GWh
+S9;La Pobla de Mafumet (cogeneració Repsol, secret);98,6 MW × 0,70;Supòsit;"605 GWh; mateix Tarragonès/Baix Camp"
+S10;Plana del Vent;residu: 1.328 GWh;Tancament amb ICAEN;Baix Camp ±0,5 TWh (A i B)
+S11;Bombament exclòs;Sallente 446 MW, Tavascan 88 MW;ICAEN: 534 MW d'emmagatzematge;Pallars Jussà i Sobirà
+S12;Eòlica: factor de capacitat uniforme;2.283 h (3.142 GWh / 1.376 MW);ICAEN + registre de parcs;Diferències reals entre parcs no recollides
+S13;Carburants: energia per massa;43,5 MJ/kg per a tots;Estudi Roura;Calibrat al Balanç: només afecta el repartiment gasolina/gasoil (<2%)
+S14;Turismes dièsel: +8% km i 25% més eficients;1,08 / 1,25;"Estudi Roura; km confirmats per DGT (+7,6%)";"Amb 1,10: turismes +1,2 TWh, camions −1,2 TWh; bossa sense canvis"
+S15;Tota la gasolina és de turismes;—;Estudi Roura;Ignora motos i furgonetes de gasolina (~1 TWh)
+S16;"Camions repartits per població; referència Tarragona per a l'excés";—;Estudi Roura;Principal incertesa territorial dels carburants
+S17;Estructura provincial CORES;mitjana 2021-2025 sobre totals 2023;Validat J. Ferrer;"Bossa de carretera 9,1 TWh (6,7 amb 2023 pur; 11,2 amb 2024)"
+S18;Parc de turismes i població;2024;IDESCAT / OTLE;<1%
+S19;Combustibles domèstics sense xarxa;demanda de calor per càpita uniforme − gas domèstic;Supòsit propi;No recull diferències climàtiques
+S20;Electricitat de transport en secret;"221 GWh de vehicle elèctric per població (totes les comarques); 503 GWh de tracció ferroviària per població entre les 29 comarques amb ferrocarril electrificat";"Balanç 2023 (carretera/ferrocarril); llista de comarques d'elaboració pròpia, sense font documental: PENDENT DE VALIDAR";Sense ferrocarril electrificat: Alt Urgell, Alta Ribagorça, Aran, Baix Empordà, Berguedà, Garrotxa, Lluçanès, Moianès, Noguera, Pallars Jussà, Pallars Sobirà, Pla de l'Estany, Solsonès, Terra Alta
+S21;Renovables tèrmiques directes fora del dèficit;7,9 TWh;Validat J. Ferrer;B i C1
+S22;Producció 2050 per tecnologia;PROENCAT taula 5.8 sobre MW municipals PLATER;PROENCAT / PLATER;—
+S23;Eòlica marina;"13.358 GWh; Alt Empordà o bossa";"PROENCAT; validat J. Ferrer";Dues versions
+S24;Factors d'electrificació;"0,30 calor domèstica/serveis i turismes; 0,45 camions; 0,75 indústria (gasos de refineria 0, S28); 0,40 primari; 2,0 aviació/navegació";"Supòsits propis validats per J. Ferrer; contrast amb PROENCAT";C2
+S25;Pèrdues de xarxa;8,9% del consum elèctric;Balanç 2023;A, B, C1 i C2 (B i C1 des de la v4.2)
+S26;"Assignació: τ = 1 nivell; bossa per quota proporcional; importació a 10 nivells";—;Validat J. Ferrer;Pestanyes Assig/Fluxos
+S27;Refineria de Tarragona: part dels productes petrolífers consumits a Catalunya que hi surten;"sortida sense gasos de refineria ni nafta / (sortida + importacions netes de productes sense nafta); gasos de refineria sencers";Balanç energètic 2023, transformació i saldo d'importació;Només lectura B «on es transforma» (Tarragonès)
+S28;C2: la refineria de Tarragona tanca;factor d'electrificació dels gasos de refineria = 0 (10,9 TWh que avui crema la química del Tarragonès desapareixen);Decisió J. Ferrer 25/11/2026;"Tarragonès C2 −18,5 → −9,6 TWh; si la química hagués de substituir aquesta calor, tornaria a −18,5"
+S29;Juneda: gas de serveis = cogeneració de purins;"fòssil generat (133,8 GWh)/0,42 fora del consum final; la resta (202 GWh PCS) a calor industrial";"Historial municipal 2013-2024; ICAEN inclou l'assecatge de purins a «altres no renovables»; decisió J. Ferrer 27/12/2026";"Garrigues 46,0 → 36,2 MWh/hab; gas de serveis de la resta de comarques sense rebaixa del 10%; totals catalans iguals"

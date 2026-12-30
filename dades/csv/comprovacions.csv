@@ -1,0 +1,35 @@
+﻿Comprovació;Model;Referència;Diferència_pct;Tolerància_pct;Resultat;Font_de_referència;Nota
+Consum d'energia final total (GWh);161097,9;161097,9;0,0;1,0;OK;Balanç energètic 2023, fila «Consum d'energia final»;
+Consum final d'electricitat (GWh);40258,9;40258,4;0,0;1,0;OK;Balanç energètic 2023, columna energia elèctrica;
+Consum final de gas natural, 4 sectors (GWh PCI);28693,2;28693,2;0,0;1,0;OK;Balanç energètic 2023, gas natural (indústria, serveis, domèstic, primari);El gas de transport (0,5 TWh) va dins dels carburants
+Carburants de carretera, comarques + bossa (GWh);57165,9;57166,1;0,0;1,0;OK;Balanç 2023, carretera menys electricitat;
+Pèrdues de xarxa (GWh);3580,2;3579,3;0,02;1,0;OK;Balanç elèctric ICAEN 2023;
+Població (hab.);8012231,0;8012231,0;0,0;0,1;OK;IDESCAT 2024 (full Pob_ETCA);
+Generació bruta total 2023 (GWh);40829,9;40830,0;0,0;1,0;OK;Balanç elèctric ICAEN 2010-2024;
+  nuclear;23385,9;23385,9;0,0;1,0;OK;ídem;
+  fòssil (cicles+cogeneració+altres);10349,9;10349,9;0,0;1,0;OK;ídem;
+  hidràulica 2023;2235,0;2235,0;0,0;1,0;OK;ídem;
+  eòlica;3142,2;3142,2;0,0;1,0;OK;ídem;
+  FV i altres renovables;1716,9;1716,9;0,0;1,0;OK;ídem;
+Pressupost dels municipis en secret (GWh);14042,4;14042,5;0,0;0,1;OK;ICAEN total − suma declarada del dataset municipal;Vandellòs nuclear + hidràulica i eòlica secretes + altres + la Pobla de Mafumet + Plana del Vent
+Potència eòlica del registre (MW);1376,1;1375,8;0,02;0,5;OK;ICAEN, potència eòlica 31/12/2023;
+Potència hidràulica identificada (MW);1706,9;1821,1;-6,27;8,0;OK;ICAEN, hidràulica sense bombament;"Falten ~114 MW de minihidràulica en municipis no identificats; la seva producció queda dins «FV i altres»"
+Factor de càrrega hidràulica en secret;0,139;0,14;-0,82;5,0;OK;mitjana catalana 2023;
+Factor de càrrega Plana del Vent (residu);0,181;0,188;-3,41;15,0;OK;mitjana dels cicles combinats catalans 2023;Contrast de plausibilitat, no dada: ±0,5 TWh d'incertesa al Baix Camp (només balanços A i B)
+Factor de càrrega Ascó (2.060 MW);0,803;0,8;0,37;8,0;OK;plausible amb dues recàrregues el 2023;Dada declarada
+Factor de càrrega Vandellòs II (1.087 MW);0,934;0,92;1,56;5,0;OK;plausible sense recàrrega el 2023;Per diferència: ICAEN nuclear − Ascó
+Hidràulica normalitzada (GWh bruts);4002,9;4002,9;0,0;0,1;OK;Balanç elèctric ICAEN 2010-2024, mitjana 2014-2023;
+Relació km dièsel/gasolina (turismes);1,08;1,076;0,37;1,0;OK;DGT, Informe km recorridos 2023, taula 12;Supòsit de l'estudi Roura confirmat
+CORES carretera 2023 vs Balanç (GWh);56627,9;57166,0;-0,94;2,0;OK;Balanç 2023;Factor de calibració 1,010
+Generació 2050 neta amb marina (GWh);115736,6;115947,1;-0,18;1,0;OK;PROENCAT 2050, taula D.7.3;Hidràulica pròpia (4.003) en lloc de 4.216 amb bombament
+FV PLATER municipal, assignada a comarques (MW);33151,6;33152,7;0,0;0,5;OK;PLATER, objectius 2050;
+Eòlica PLATER municipal, assignada a comarques (MW);23134,5;23136,0;-0,01;0,5;OK;PLATER, objectius 2050;
+Consum electrificat C2 (GWh);102479,5;111393,5;-8,0;5,0;REVISAR;PROENCAT 2050, demanda global en barres;"Contrast de plausibilitat dels factors d'electrificació. REVISAR esperat: amb S28 (la refineria tanca) el consum baixa 8,9 TWh; amb la refineria, el model dona 111,4 TWh, igual que el PROENCAT"
+Assignació A: rebut + importat = dèficit (GWh);30069,0;30069,0;0,0;0,1;OK;conservació del model;
+Assignació A combustible importat: rebut + importat = dèficit (GWh);39589,6;39589,6;0,0;0,1;OK;conservació del model;
+Assignació B: rebut + importat = dèficit (GWh);124805,4;124805,4;0,0;0,1;OK;conservació del model;
+Assignació B combustible importat: rebut + importat = dèficit (GWh);137038,4;137038,4;0,0;0,1;OK;conservació del model;
+Assignació B on es transforma: rebut + importat = dèficit (GWh);101480,4;101480,4;0,0;0,1;OK;conservació del model;
+Assignació C1 marina comarcal: rebut + importat = dèficit (GWh);18346,9;18346,9;0,0;0,1;OK;conservació del model;
+Assignació C2 marina comarcal: rebut + importat = dèficit (GWh);46683,0;46683,0;0,0;0,1;OK;conservació del model;
+Assignació C2 marina a bossa: rebut + importat = dèficit (GWh);46683,0;46683,0;0,0;0,1;OK;conservació del model;

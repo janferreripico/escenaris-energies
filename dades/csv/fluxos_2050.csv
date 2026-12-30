@@ -1,0 +1,391 @@
+﻿origen;desti;GWh;fronteres
+Alt Camp;Baix Llobregat;171,534;2
+Alt Camp;Baix Penedès;3,066;1
+Alt Camp;Barcelonès;245,702;3
+Alt Camp;Garraf;49,745;2
+Alt Camp;Garrotxa;0,3;5
+Alt Camp;Gironès;0,11;6
+Alt Camp;Maresme;12,615;4
+Alt Camp;Osona;0,543;4
+Alt Camp;Pla d'Urgell;0,135;3
+Alt Camp;Selva;0,165;5
+Alt Camp;Tarragonès;473,063;1
+Alt Camp;Vallès Occidental;103,914;3
+Alt Camp;Vallès Oriental;17,685;4
+Alt Empordà;Baix Llobregat;337,749;5
+Alt Empordà;Baix Penedès;0,301;7
+Alt Empordà;Barcelonès;3574,711;4
+Alt Empordà;Garraf;36,033;6
+Alt Empordà;Garrotxa;647,912;1
+Alt Empordà;Gironès;647,83;1
+Alt Empordà;Maresme;1356,201;3
+Alt Empordà;Osona;158,725;2
+Alt Empordà;Pla d'Urgell;0,265;6
+Alt Empordà;Selva;131,19;2
+Alt Empordà;Tarragonès;46,375;7
+Alt Empordà;Vallès Occidental;1511,841;4
+Alt Empordà;Vallès Oriental;1901,204;3
+Alt Penedès;Baix Llobregat;47,059;1
+Alt Penedès;Baix Penedès;0,309;1
+Alt Penedès;Barcelonès;67,406;2
+Alt Penedès;Garraf;13,647;1
+Alt Penedès;Garrotxa;0,03;5
+Alt Penedès;Gironès;0,03;5
+Alt Penedès;Maresme;3,461;3
+Alt Penedès;Osona;0,055;4
+Alt Penedès;Pla d'Urgell;0,005;4
+Alt Penedès;Selva;0,045;4
+Alt Penedès;Tarragonès;17,564;2
+Alt Penedès;Vallès Occidental;28,508;2
+Alt Penedès;Vallès Oriental;4,852;3
+Alt Urgell;Baix Llobregat;112,944;3
+Alt Urgell;Baix Penedès;0,273;4
+Alt Urgell;Barcelonès;161,779;4
+Alt Urgell;Garraf;12,05;4
+Alt Urgell;Garrotxa;3,968;3
+Alt Urgell;Gironès;1,46;4
+Alt Urgell;Maresme;8,306;5
+Alt Urgell;Osona;2,643;3
+Alt Urgell;Pla d'Urgell;0,655;2
+Alt Urgell;Selva;0,804;4
+Alt Urgell;Tarragonès;42,154;4
+Alt Urgell;Vallès Occidental;185,986;3
+Alt Urgell;Vallès Oriental;31,653;4
+Alta Ribagorça;Baix Llobregat;22,973;5
+Alta Ribagorça;Baix Penedès;0,056;6
+Alta Ribagorça;Barcelonès;32,906;6
+Alta Ribagorça;Garraf;2,451;6
+Alta Ribagorça;Garrotxa;0,807;5
+Alta Ribagorça;Gironès;0,297;6
+Alta Ribagorça;Maresme;1,69;7
+Alta Ribagorça;Osona;0,538;5
+Alta Ribagorça;Pla d'Urgell;0,362;3
+Alta Ribagorça;Selva;0,163;6
+Alta Ribagorça;Tarragonès;8,574;6
+Alta Ribagorça;Vallès Occidental;37,829;5
+Alta Ribagorça;Vallès Oriental;6,438;6
+Anoia;Baix Llobregat;823,118;1
+Anoia;Baix Penedès;1,991;2
+Anoia;Barcelonès;1179,018;2
+Anoia;Garraf;87,816;2
+Anoia;Garrotxa;1,44;4
+Anoia;Gironès;0,53;5
+Anoia;Maresme;60,536;3
+Anoia;Osona;2,606;3
+Anoia;Pla d'Urgell;0,238;3
+Anoia;Selva;0,793;4
+Anoia;Tarragonès;307,215;2
+Anoia;Vallès Occidental;498,638;2
+Anoia;Vallès Oriental;84,863;3
+Aran;Baix Llobregat;27,474;5
+Aran;Baix Penedès;0,066;6
+Aran;Barcelonès;39,354;6
+Aran;Garraf;2,931;6
+Aran;Garrotxa;0,965;5
+Aran;Gironès;0,355;6
+Aran;Maresme;2,021;7
+Aran;Osona;0,643;5
+Aran;Pla d'Urgell;0,159;4
+Aran;Selva;0,195;6
+Aran;Tarragonès;10,254;6
+Aran;Vallès Occidental;45,243;5
+Aran;Vallès Oriental;7,7;6
+Bages;Baix Llobregat;302,114;1
+Bages;Baix Penedès;0,269;3
+Bages;Barcelonès;432,743;2
+Bages;Garraf;32,232;2
+Bages;Garrotxa;1,437;3
+Bages;Gironès;0,528;4
+Bages;Maresme;22,219;3
+Bages;Osona;2,6;2
+Bages;Pla d'Urgell;0,087;3
+Bages;Selva;0,791;3
+Bages;Tarragonès;41,482;3
+Bages;Vallès Occidental;497,496;1
+Bages;Vallès Oriental;84,669;2
+Baix Camp;Baix Llobregat;32,392;3
+Baix Camp;Baix Penedès;0,579;2
+Baix Camp;Barcelonès;46,397;4
+Baix Camp;Garraf;9,394;3
+Baix Camp;Garrotxa;0,057;6
+Baix Camp;Gironès;0,021;7
+Baix Camp;Maresme;2,382;5
+Baix Camp;Osona;0,103;5
+Baix Camp;Pla d'Urgell;0,069;3
+Baix Camp;Selva;0,031;6
+Baix Camp;Tarragonès;242,828;1
+Baix Camp;Vallès Occidental;19,623;4
+Baix Camp;Vallès Oriental;3,34;5
+Baix Ebre;Baix Llobregat;123,255;4
+Baix Ebre;Baix Penedès;2,203;3
+Baix Ebre;Barcelonès;176,548;5
+Baix Ebre;Garraf;35,744;4
+Baix Ebre;Garrotxa;0,216;7
+Baix Ebre;Gironès;0,079;8
+Baix Ebre;Maresme;9,065;6
+Baix Ebre;Osona;0,39;6
+Baix Ebre;Pla d'Urgell;0,715;3
+Baix Ebre;Selva;0,119;7
+Baix Ebre;Tarragonès;923,993;2
+Baix Ebre;Vallès Occidental;74,667;5
+Baix Ebre;Vallès Oriental;12,708;6
+Baix Empordà;Baix Llobregat;24,9;4
+Baix Empordà;Baix Penedès;0,022;6
+Baix Empordà;Barcelonès;263,537;3
+Baix Empordà;Garraf;2,656;5
+Baix Empordà;Garrotxa;6,464;2
+Baix Empordà;Gironès;17,57;1
+Baix Empordà;Maresme;99,983;2
+Baix Empordà;Osona;4,305;2
+Baix Empordà;Pla d'Urgell;0,003;7
+Baix Empordà;Selva;9,672;1
+Baix Empordà;Tarragonès;1,258;7
+Baix Empordà;Vallès Occidental;111,457;3
+Baix Empordà;Vallès Oriental;140,162;2
+Berguedà;Baix Llobregat;262,861;2
+Berguedà;Baix Penedès;0,234;4
+Berguedà;Barcelonès;376,517;3
+Berguedà;Garraf;28,044;3
+Berguedà;Garrotxa;9,236;2
+Berguedà;Gironès;3,397;3
+Berguedà;Maresme;19,332;4
+Berguedà;Osona;6,15;2
+Berguedà;Pla d'Urgell;0,206;3
+Berguedà;Selva;1,87;3
+Berguedà;Tarragonès;36,092;4
+Berguedà;Vallès Occidental;432,857;2
+Berguedà;Vallès Oriental;73,668;3
+Cerdanya;Baix Llobregat;18,702;3
+Cerdanya;Baix Penedès;0,017;5
+Cerdanya;Barcelonès;26,788;4
+Cerdanya;Garraf;1,995;4
+Cerdanya;Garrotxa;1,786;2
+Cerdanya;Gironès;0,657;3
+Cerdanya;Maresme;3,739;4
+Cerdanya;Osona;1,189;2
+Cerdanya;Pla d'Urgell;0,04;3
+Cerdanya;Selva;0,362;3
+Cerdanya;Tarragonès;2,568;5
+Cerdanya;Vallès Occidental;30,796;3
+Cerdanya;Vallès Oriental;14,247;3
+Conca de Barberà;Baix Llobregat;592,14;2
+Conca de Barberà;Baix Penedès;3,893;2
+Conca de Barberà;Barcelonès;848,17;3
+Conca de Barberà;Garraf;63,173;3
+Conca de Barberà;Garrotxa;1,036;5
+Conca de Barberà;Gironès;0,381;6
+Conca de Barberà;Maresme;43,549;4
+Conca de Barberà;Osona;1,875;4
+Conca de Barberà;Pla d'Urgell;1,264;2
+Conca de Barberà;Selva;0,57;5
+Conca de Barberà;Tarragonès;600,757;2
+Conca de Barberà;Vallès Occidental;358,714;3
+Conca de Barberà;Vallès Oriental;61,049;4
+Garrigues;Baix Llobregat;751,552;3
+Garrigues;Baix Penedès;4,941;3
+Garrigues;Barcelonès;1076,509;4
+Garrigues;Garraf;80,18;4
+Garrigues;Garrotxa;1,315;6
+Garrigues;Gironès;0,484;7
+Garrigues;Maresme;55,273;5
+Garrigues;Osona;2,38;5
+Garrigues;Pla d'Urgell;11,852;1
+Garrigues;Selva;0,724;6
+Garrigues;Tarragonès;762,49;3
+Garrigues;Vallès Occidental;455,284;4
+Garrigues;Vallès Oriental;77,485;5
+Lluçanès;Baix Llobregat;107,365;2
+Lluçanès;Baix Penedès;0,096;4
+Lluçanès;Barcelonès;153,788;3
+Lluçanès;Garraf;11,454;3
+Lluçanès;Garrotxa;3,772;2
+Lluçanès;Gironès;1,388;3
+Lluçanès;Maresme;21,464;3
+Lluçanès;Osona;6,829;1
+Lluçanès;Pla d'Urgell;0,031;4
+Lluçanès;Selva;2,076;2
+Lluçanès;Tarragonès;14,742;4
+Lluçanès;Vallès Occidental;176,8;2
+Lluçanès;Vallès Oriental;81,792;2
+Moianès;Baix Llobregat;18,976;2
+Moianès;Baix Penedès;0,017;4
+Moianès;Barcelonès;73,884;2
+Moianès;Garraf;2,024;3
+Moianès;Garrotxa;0,667;2
+Moianès;Gironès;0,245;3
+Moianès;Maresme;10,312;2
+Moianès;Osona;1,207;1
+Moianès;Pla d'Urgell;0,005;4
+Moianès;Selva;0,367;2
+Moianès;Tarragonès;2,605;4
+Moianès;Vallès Occidental;84,94;1
+Moianès;Vallès Oriental;39,295;1
+Montsià;Baix Llobregat;68,598;5
+Montsià;Baix Penedès;1,226;4
+Montsià;Barcelonès;98,259;6
+Montsià;Garraf;19,894;5
+Montsià;Garrotxa;0,12;8
+Montsià;Gironès;0,044;9
+Montsià;Maresme;5,045;7
+Montsià;Osona;0,217;7
+Montsià;Pla d'Urgell;0,398;4
+Montsià;Selva;0,066;8
+Montsià;Tarragonès;514,251;3
+Montsià;Vallès Occidental;41,556;6
+Montsià;Vallès Oriental;7,072;7
+Noguera;Baix Llobregat;501,792;3
+Noguera;Baix Penedès;1,214;4
+Noguera;Barcelonès;718,757;4
+Noguera;Garraf;53,534;4
+Noguera;Garrotxa;6,486;4
+Noguera;Gironès;2,386;5
+Noguera;Maresme;36,904;5
+Noguera;Osona;4,319;4
+Noguera;Pla d'Urgell;7,914;1
+Noguera;Selva;1,313;5
+Noguera;Tarragonès;187,285;4
+Noguera;Vallès Occidental;826,307;3
+Noguera;Vallès Oriental;140,629;4
+Pallars Jussà;Baix Llobregat;155,985;4
+Pallars Jussà;Baix Penedès;0,377;5
+Pallars Jussà;Barcelonès;223,429;5
+Pallars Jussà;Garraf;16,641;5
+Pallars Jussà;Garrotxa;5,481;4
+Pallars Jussà;Gironès;2,016;5
+Pallars Jussà;Maresme;11,472;6
+Pallars Jussà;Osona;3,65;4
+Pallars Jussà;Pla d'Urgell;2,46;2
+Pallars Jussà;Selva;1,11;5
+Pallars Jussà;Tarragonès;58,219;5
+Pallars Jussà;Vallès Occidental;256,862;4
+Pallars Jussà;Vallès Oriental;43,715;5
+Pallars Sobirà;Baix Llobregat;57,141;4
+Pallars Sobirà;Baix Penedès;0,138;5
+Pallars Sobirà;Barcelonès;81,848;5
+Pallars Sobirà;Garraf;6,096;5
+Pallars Sobirà;Garrotxa;2,008;4
+Pallars Sobirà;Gironès;0,738;5
+Pallars Sobirà;Maresme;4,202;6
+Pallars Sobirà;Osona;1,337;4
+Pallars Sobirà;Pla d'Urgell;0,332;3
+Pallars Sobirà;Selva;0,407;5
+Pallars Sobirà;Tarragonès;21,327;5
+Pallars Sobirà;Vallès Occidental;94,095;4
+Pallars Sobirà;Vallès Oriental;16,014;5
+Pla de l'Estany;Baix Llobregat;15,607;5
+Pla de l'Estany;Baix Penedès;0,014;7
+Pla de l'Estany;Barcelonès;165,182;4
+Pla de l'Estany;Garraf;1,665;6
+Pla de l'Estany;Garrotxa;29,939;1
+Pla de l'Estany;Gironès;29,935;1
+Pla de l'Estany;Maresme;62,668;3
+Pla de l'Estany;Osona;7,334;2
+Pla de l'Estany;Pla d'Urgell;0,012;6
+Pla de l'Estany;Selva;6,062;2
+Pla de l'Estany;Tarragonès;2,143;7
+Pla de l'Estany;Vallès Occidental;69,86;4
+Pla de l'Estany;Vallès Oriental;87,852;3
+Priorat;Baix Llobregat;136,275;3
+Priorat;Baix Penedès;0,896;3
+Priorat;Barcelonès;195,197;4
+Priorat;Garraf;14,539;4
+Priorat;Garrotxa;0,238;6
+Priorat;Gironès;0,088;7
+Priorat;Maresme;10,022;5
+Priorat;Osona;0,432;5
+Priorat;Pla d'Urgell;0,791;2
+Priorat;Selva;0,131;6
+Priorat;Tarragonès;375,824;2
+Priorat;Vallès Occidental;82,554;4
+Priorat;Vallès Oriental;14,05;5
+Ribera d'Ebre;Baix Llobregat;258,662;4
+Ribera d'Ebre;Baix Penedès;4,623;3
+Ribera d'Ebre;Barcelonès;370,503;5
+Ribera d'Ebre;Garraf;75,013;4
+Ribera d'Ebre;Garrotxa;1,23;6
+Ribera d'Ebre;Gironès;0,452;7
+Ribera d'Ebre;Maresme;19,023;6
+Ribera d'Ebre;Osona;0,819;6
+Ribera d'Ebre;Pla d'Urgell;4,079;2
+Ribera d'Ebre;Selva;0,249;7
+Ribera d'Ebre;Tarragonès;1939,083;2
+Ribera d'Ebre;Vallès Occidental;156,695;5
+Ribera d'Ebre;Vallès Oriental;26,668;6
+Ripollès;Baix Llobregat;6,521;3
+Ripollès;Baix Penedès;0,006;5
+Ripollès;Barcelonès;25,391;3
+Ripollès;Garraf;0,696;4
+Ripollès;Garrotxa;1,693;1
+Ripollès;Gironès;0,623;2
+Ripollès;Maresme;3,544;3
+Ripollès;Osona;1,127;1
+Ripollès;Pla d'Urgell;0,005;4
+Ripollès;Selva;0,343;2
+Ripollès;Tarragonès;0,895;5
+Ripollès;Vallès Occidental;10,739;3
+Ripollès;Vallès Oriental;13,504;2
+Segarra;Baix Llobregat;464,899;2
+Segarra;Baix Penedès;1,124;3
+Segarra;Barcelonès;665,912;3
+Segarra;Garraf;49,598;3
+Segarra;Garrotxa;2,211;4
+Segarra;Gironès;0,813;5
+Segarra;Maresme;34,191;4
+Segarra;Osona;1,472;4
+Segarra;Pla d'Urgell;0,992;2
+Segarra;Selva;0,448;5
+Segarra;Tarragonès;173,516;3
+Segarra;Vallès Occidental;281,632;3
+Segarra;Vallès Oriental;47,931;4
+Segrià;Baix Llobregat;351,66;4
+Segrià;Baix Penedès;2,312;4
+Segrià;Barcelonès;503,712;5
+Segrià;Garraf;37,517;5
+Segrià;Garrotxa;4,545;5
+Segrià;Gironès;1,672;6
+Segrià;Maresme;25,863;6
+Segrià;Osona;3,027;5
+Segrià;Pla d'Urgell;15,075;1
+Segrià;Selva;0,92;6
+Segrià;Tarragonès;969,824;3
+Segrià;Vallès Occidental;579,084;4
+Segrià;Vallès Oriental;98,554;5
+Solsonès;Baix Llobregat;718,286;2
+Solsonès;Baix Penedès;1,737;3
+Solsonès;Barcelonès;1028,859;3
+Solsonès;Garraf;76,631;3
+Solsonès;Garrotxa;9,284;3
+Solsonès;Gironès;3,415;4
+Solsonès;Maresme;52,826;4
+Solsonès;Osona;6,183;3
+Solsonès;Pla d'Urgell;1,533;2
+Solsonès;Selva;1,88;4
+Solsonès;Tarragonès;268,088;3
+Solsonès;Vallès Occidental;1182,811;2
+Solsonès;Vallès Oriental;201,302;3
+Terra Alta;Baix Llobregat;147,706;5
+Terra Alta;Baix Penedès;2,64;4
+Terra Alta;Barcelonès;211,571;6
+Terra Alta;Garraf;42,835;5
+Terra Alta;Garrotxa;0,702;7
+Terra Alta;Gironès;0,258;8
+Terra Alta;Maresme;10,863;7
+Terra Alta;Osona;0,468;7
+Terra Alta;Pla d'Urgell;2,329;3
+Terra Alta;Selva;0,142;8
+Terra Alta;Tarragonès;1107,289;3
+Terra Alta;Vallès Occidental;89,479;6
+Terra Alta;Vallès Oriental;15,228;7
+Urgell;Baix Llobregat;300,764;3
+Urgell;Baix Penedès;1,977;3
+Urgell;Barcelonès;430,809;4
+Urgell;Garraf;32,087;4
+Urgell;Garrotxa;1,43;5
+Urgell;Gironès;0,526;6
+Urgell;Maresme;22,12;5
+Urgell;Osona;0,952;5
+Urgell;Pla d'Urgell;4,743;1
+Urgell;Selva;0,29;6
+Urgell;Tarragonès;305,141;3
+Urgell;Vallès Occidental;182,201;4
+Urgell;Vallès Oriental;31,009;5

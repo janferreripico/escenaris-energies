@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si fas servir aquest treball, cita'l així."
+title: "Mapa de sobirania energètica comarcal"
+type: dataset
+authors:
+  - name: "Institut pel Futur"
+version: "4.7"
+date-released: 2026-12-30
+license: CC-BY-4.0
+abstract: "Balanç energètic de les 43 comarques de Catalunya el 2023 i el 2050: consum, generació i repartiment dels excedents, amb dades municipals, supòsits i codi."
